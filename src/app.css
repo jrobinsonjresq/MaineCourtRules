@@ -1,0 +1,149 @@
+@import 'tailwindcss';
+@plugin "tailwindcss-animate";
+@theme {
+	--font-family: var(--font-family);
+}
+@utility text-xsm {
+	font-size: var(--text-xsm);
+	line-height: var(--text-xsm--line-height);
+}
+
+body {
+	font-family: var(--font-family);
+	line-height: 1.5;
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+}
+
+.link {
+	@apply underline hover:no-underline hover:text-gray-500 cursor-pointer;
+}
+
+#app {
+	@apply flex flex-col min-h-[100dvh] text-sm min-[512px]:text-base;
+}
+
+#sets-rules {
+	@apply grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-5xl mx-auto p-4 pb-20;
+}
+#sets-rules > a {
+	@apply border border-gray-200 p-4 aspect-square text-center flex flex-col justify-center items-center gap-1 hover:bg-gray-50 active:scale-95 transition-all duration-100;
+}
+
+#content-structure {
+	@apply p-4 w-full max-w-7xl mx-auto;
+}
+#content-structure .note {
+	@apply mb-2 text-gray-700 border-l-2 border-gray-200 pl-2.5 py-0.5;
+}
+
+#content {
+	@apply flex items-start flex-col md:flex-row md:p-4 w-full max-w-7xl mx-auto gap-4 pb-8 min-h-[70dvh];
+}
+#content-main {
+	@apply md:border border-gray-200 p-4 w-full;
+}
+
+.font-tiny-title {
+	@apply !text-base sm:!text-lg lg:!text-base xl:!text-lg;
+}
+.font-small-title {
+	@apply !text-lg sm:!text-xl lg:!text-lg xl:!text-xl;
+}
+.font-medium-title {
+	@apply !text-xl sm:!text-2xl lg:!text-xl xl:!text-2xl;
+}
+.font-large-title {
+	@apply !text-2xl sm:!text-3xl lg:!text-2xl xl:!text-3xl;
+}
+.font-very-large-title {
+	@apply !text-3xl sm:!text-4xl lg:!text-3xl xl:!text-4xl;
+}
+.font-tiny-body {
+	@apply !text-xs sm:!text-sm lg:!text-sm;
+}
+.font-small-body {
+	@apply !text-xsm sm:!text-sm lg:!text-base;
+}
+.font-medium-body {
+	@apply !text-sm sm:!text-base lg:!text-lg;
+}
+.font-large-body {
+	@apply !text-base sm:!text-lg lg:!text-xl;
+}
+.font-very-large-body {
+	@apply !text-lg sm:!text-xl lg:!text-2xl;
+}
+
+#content-main .title {
+	@apply text-center font-bold mb-4 mt-2;
+	@apply text-lg sm:text-xl lg:text-lg xl:text-xl;
+}
+#content-main .body {
+	@apply space-y-4 text-gray-700;
+	@apply text-xs sm:text-sm lg:text-base;
+}
+
+#flying-table-of-contents {
+	@apply overflow-y-auto overflow-x-hidden shrink-0 bg-gray-50 p-2;
+	@apply hidden md:block;
+	@apply md:max-h-[calc(100dvh-32px)] md:w-[300px] md:border-0 md:transition-none md:shadow-none;
+	@apply md:sticky md:right-[unset] md:bottom-[unset] md:top-4 md:translate-x-0;
+	@apply text-xsm;
+}
+#flying-table-of-contents > div,
+#mobile-table-of-contents > div {
+	@apply leading-[1.325];
+}
+#flying-table-of-contents h1,
+#mobile-table-of-contents h1 {
+	@apply text-base font-semibold mb-1.5;
+}
+#flying-table-of-contents a,
+#mobile-table-of-contents a {
+	@apply hover:underline;
+}
+
+#breadcrumb {
+	@apply bg-gray-50 border-b md:border-b-0 border-gray-200 px-4 py-2 md:pt-0 md:px-0 md:bg-white w-full;
+}
+#breadcrumb a {
+	@apply underline hover:no-underline hover:text-black/50 text-black;
+}
+#breadcrumb .arrow {
+	@apply text-gray-400;
+}
+
+#header {
+	@apply text-center px-4 py-2 border-b border-gray-200;
+}
+#header .title {
+	@apply text-xl sm:text-2xl font-bold;
+}
+#header .tagline {
+	@apply text-xs min-[400px]:text-sm text-gray-500;
+}
+
+#footer {
+	@apply mt-auto p-4 text-center bg-gray-50;
+}
+#footer .disclaimer {
+	@apply text-gray-600;
+}
+
+.popover-animate {
+	@apply data-[state=open]:animate-in data-[state=closed]:animate-out data-[side=bottom]:slide-in-from-top-4 data-[side=left]:slide-in-from-right-4 data-[side=right]:slide-in-from-left-4 data-[side=top]:slide-in-from-bottom-4;
+}
+.animate-in-fade {
+	@apply data-[state=open]:fade-in-0;
+}
+.animate-out-fade {
+	@apply data-[state=closed]:fade-out-0;
+}
+.animate-in-zoom {
+	@apply data-[state=open]:zoom-in-95;
+}
+.animate-out-zoom {
+	@apply data-[state=closed]:zoom-out-95;
+}
