@@ -62,7 +62,7 @@
 				<h1 class="title">Maine Court Rules</h1>
 			</a>
 			<p class="tagline">
-				An unofficial publication brought to you by <a
+				An unofficial republication maintained by <a
 					href="https://jrobinsonesq.com/"
 					class="link"
 					target="_blank">J. Robinson Esq. PLLC</a
@@ -75,9 +75,12 @@
 
 	<footer id="footer">
 		<div class="flex flex-col items-center pt-4">
-			<img src="/JREsq Logo.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(75%,320px)]" />
-			<!-- <p class="font-semibold text-lg">J. Robinson Esq. PLLC</p> -->
+			<a href="https://jrobinsonesq.com">
+				<img src="/JREsq-stamp.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(75%,60px)]" />
+				<!-- <p class="font-semibold text-lg">J. Robinson Esq. PLLC</p> -->
+			</a>
 			<p class="mt-3">
+				Direct corrections or comments to 
 				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700"
 					>courtrules@jrobinsonesq.com</a
 				>
@@ -86,12 +89,16 @@
 		<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>
 		<div class="disclaimer">
 			<p class="text-balance max-w-lg mx-auto">
-				This website is not affiliated with the Maine Judicial Branch. Users should verify rule
-				language from the official source.
+				This website is not affiliated with the Maine Judicial Branch. 
+			</p>
+			<br>
+			<p>
+				Due care was taken in transcribing these rules from the official PDFs, but errors may exist. <br>
+				Users should verify rule language from the official source.
 			</p>
 		</div>
 		<div class="w-[144px] h-px my-4 bg-gray-200 mx-auto"></div>
-		&copy; {new Date().getFullYear()} Maine Court Rules
+		&copy; {new Date().getFullYear()} Maine Court Rules (no copyright on government works)
 		<br /><br />
 	</footer>
 </div>
