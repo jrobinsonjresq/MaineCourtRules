@@ -24,6 +24,7 @@
 				title="CRIMINAL PROCEDURE"
 				slug="/criminal-procedure"
 				data={DATA_CRIMINAL_PROCEDURE}
+				customClassDescriptionRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -41,6 +42,7 @@
 		title="CRIMINAL PROCEDURE"
 		slug="/criminal-procedure"
 		data={DATA_CRIMINAL_PROCEDURE}
+		customClassDescriptionRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />

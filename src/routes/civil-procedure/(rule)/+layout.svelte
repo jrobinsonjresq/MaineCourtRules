@@ -22,6 +22,7 @@
 				title="CIVIL PROCEDURE"
 				slug="/civil-procedure"
 				data={DATA_CIVIL_PROCEDURE}
+				customClassDescriptionRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -35,6 +36,11 @@
 	</div>
 </div>
 <MobileTableOfContents>
-	<TableOfContents title="CIVIL PROCEDURE" slug="/civil-procedure" data={DATA_CIVIL_PROCEDURE} />
+	<TableOfContents
+		title="CIVIL PROCEDURE"
+		slug="/civil-procedure"
+		data={DATA_CIVIL_PROCEDURE}
+		customClassDescriptionRule="!hidden"
+	/>
 </MobileTableOfContents>
 <ContentFontSettings />

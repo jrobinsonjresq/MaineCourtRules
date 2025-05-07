@@ -5,5 +5,8 @@ export type PROCEDURE_TYPE = {
 		slug: string;
 		id: string;
 		name: string;
+		description?: string;
+		note?: string;
+		isNotLink?: boolean;
 	}[];
 };

@@ -9,10 +9,18 @@
 		slug: string;
 		data: PROCEDURE_TYPE[];
 		customClassTableOfContentsRules?: string;
+		customClassDescriptionRule?: string;
 		description?: Snippet;
 	};
 
-	const { title, slug, data, customClassTableOfContentsRules, description }: Props = $props();
+	const {
+		title,
+		slug,
+		data,
+		customClassTableOfContentsRules,
+		customClassDescriptionRule,
+		description
+	}: Props = $props();
 </script>
 
 <a href={slug}>
@@ -23,31 +31,67 @@
 	<tbody>
 		{#each data as c}
 			<tr>
-				<td class="whitespace-nowrap">
-					{c.id}.&emsp;
-				</td>
-				<td>
-					<p>{c.name}</p>
-					{#if c.rules && c.rules.length > 0}
-						<table
-							class="table-of-contents-rules -ml-3 min-[512px]:-ml-3.5 {customClassTableOfContentsRules}"
-						>
+				<td class="">
+					<div>
+						<table class="table-of-contents-chapter">
 							<tbody>
-								{#each c.rules as rule}
-									{@const rslug = `${slug}/${rule.slug}`}
-									{@const isActive = rslug === page.url.pathname.replace(/\/$/, '')}
-									<tr onclick={() => goto(rslug)} class={[{ '!font-bold !text-black': isActive }]}>
-										<td class="whitespace-nowrap">
-											<p class={isActive ? '-ml-3.5' : ''}>
-												&emsp;{isActive ? '➤ ' : ''}{rule.id}.&emsp;
-											</p>
-										</td>
-										<td>{rule.name}</td>
-									</tr>
-								{/each}
+								<tr>
+									<td class="whitespace-nowrap">{c.id}.&nbsp;</td><td>{c.name}</td>
+								</tr>
 							</tbody>
 						</table>
-					{/if}
+						<!-- <p>
+							{c.id}. {c.name}
+						</p> -->
+						{#if c.rules && c.rules.length > 0}
+							<table class="table-of-contents-rules ml-5 {customClassTableOfContentsRules}">
+								<tbody>
+									{#each c.rules as rule}
+										{@const rslug = `${slug}/${rule.slug}`}
+										{@const isActive = rslug === page.url.pathname.replace(/\/$/, '')}
+										<tr
+											onclick={() => (rule.isNotLink ? null : goto(rslug))}
+											class={[
+												{ '!font-bold !text-black': isActive },
+												{ 'is-not-link': rule.isNotLink }
+											]}
+										>
+											<td class="">
+												<div class={isActive ? '-ml-3.5' : ''}>
+													<table>
+														<tbody>
+															<tr class={[{ 'is-not-link': rule.isNotLink }]}>
+																<td class="whitespace-nowrap">
+																	{isActive ? '➤ ' : ''}{rule.id}.&nbsp;
+																</td>
+																<td>
+																	<p>
+																		{rule.name}
+																	</p>
+																	{#if rule.note}
+																		<p class="whitespace-pre-line text-black/70 text-sm">
+																			{rule.note}
+																		</p>
+																	{/if}
+																</td>
+															</tr>
+														</tbody>
+													</table>
+												</div>
+												<!-- {#if rule.description}
+													<p
+														class="whitespace-pre-line text-black/70 text-sm ml-4 {customClassDescriptionRule}"
+													>
+														{rule.description}
+													</p>
+												{/if} -->
+											</td>
+										</tr>
+									{/each}
+								</tbody>
+							</table>
+						{/if}
+					</div>
 				</td>
 			</tr>
 		{/each}
@@ -62,16 +106,25 @@
 	.table-of-contents tr > * {
 		@apply pb-2 align-baseline;
 	}
+	.table-of-contents-chapter td {
+		@apply !pb-0;
+	}
 	.table-of-contents-rules {
 		@apply mt-1;
 	}
 	.table-of-contents-rules td {
-		@apply pb-1;
+		@apply pb-0.5;
 	}
 	.table-of-contents-rules tr {
 		@apply text-blue-600 cursor-pointer;
 	}
 	.table-of-contents-rules tr:hover {
 		@apply underline;
+	}
+	.is-not-link {
+		@apply !text-black !cursor-default;
+	}
+	.is-not-link:hover {
+		@apply !no-underline;
 	}
 </style>

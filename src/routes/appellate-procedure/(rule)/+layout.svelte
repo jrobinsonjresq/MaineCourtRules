@@ -25,6 +25,7 @@
 				title="APPELLATE PROCEDURE"
 				slug="/appellate-procedure"
 				data={DATA_APPELLATE_PROCEDURE}
+				customClassDescriptionRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -42,6 +43,7 @@
 		title="APPELLATE PROCEDURE"
 		slug="/appellate-procedure"
 		data={DATA_APPELLATE_PROCEDURE}
+		customClassDescriptionRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />

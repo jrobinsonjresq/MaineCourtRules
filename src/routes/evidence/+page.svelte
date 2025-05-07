@@ -9,12 +9,7 @@
 
 <div id="content-structure" in:fade>
 	<div>
-		<TableOfContents
-			title="EVIDENCE"
-			slug="/evidence"
-			data={DATA_EVIDENCE}
-			customClassTableOfContentsRules="!-ml-24 min-[512px]:!-ml-28"
-		>
+		<TableOfContents title="EVIDENCE" slug="/evidence" data={DATA_EVIDENCE}>
 			{#snippet description()}
 				<p class="note">
 					Last reviewed and edited June 29, 2018

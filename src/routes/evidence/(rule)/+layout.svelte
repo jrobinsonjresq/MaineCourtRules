@@ -21,7 +21,7 @@
 				title="EVIDENCE"
 				slug="/evidence"
 				data={DATA_EVIDENCE}
-				customClassTableOfContentsRules="!-ml-20"
+				customClassDescriptionRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -39,7 +39,7 @@
 		title="EVIDENCE"
 		slug="/evidence"
 		data={DATA_EVIDENCE}
-		customClassTableOfContentsRules="!-ml-20"
+		customClassDescriptionRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />
