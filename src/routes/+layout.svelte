@@ -65,7 +65,7 @@
 				An unofficial republication maintained by <a
 					href="https://jrobinsonesq.com/"
 					class="link"
-					target="_blank">J. Robinson Esq. PLLC</a
+					target="_blank">John Robinson Jr.</a
 				>
 			</p>
 		</div>
@@ -74,23 +74,19 @@
 	{@render children()}
 
 	<footer id="footer">
-		<div class="flex flex-col items-center pt-4">
-			<a href="https://jrobinsonesq.com">
-				<img src="/JREsq-stamp.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(100%,60px)]" />
-				<!-- <p class="font-semibold text-lg">J. Robinson Esq. PLLC</p> -->
-			</a>
-			
-		</div>
-		<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>
+		<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>
 		<div class="disclaimer">
 			<p class="text-balance max-w-lg mx-auto">
 				This site is not affiliated with the State of Maine Judicial Branch. 
 				<br>
+			</p>
+			<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>	
+			<p>	
 				<b>
 					** THIS SITE IS CURRENTLY UNDER CONSTRUCTION **
 				</b>
 			</p>
-			<br>
+		<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>
 			<p>
 				While reasonable care was used in transcribing these rules from PDF to web, errors may and probably do exist.
 				<br> 
@@ -98,12 +94,18 @@
 				<a href="https://www.courts.maine.gov/rules/index.html#procedural" style="text-decoration:underline;"> official publication</a>.
 			</p>
 		</div>
-		<div class="w-[144px] h-px my-4 bg-gray-200 mx-auto"></div>
+		<div class="w-[160px] h-px my-4 bg-gray-200 mx-auto"></div>
 			<p class="mt-3">
 				Direct corrections or comments to 
 				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700">courtrules@jrobinsonesq.com
 				</a>
 			</p>
+		<div class="flex flex-col items-center pt-4">
+			<a href="https://jrobinsonesq.com">
+				<img src="/JREsq-stamp.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(50%,40px)]" />
+				<!-- <p class="font-semibold text-lg">J. Robinson Esq. PLLC</p> -->
+			</a>
+		</div>
 		<br /><br />
 	</footer>
 </div>
