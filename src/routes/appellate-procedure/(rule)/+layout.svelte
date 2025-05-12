@@ -26,6 +26,7 @@
 				slug="/appellate-procedure"
 				data={DATA_APPELLATE_PROCEDURE}
 				customClassDescriptionRule="!hidden"
+				customClassNoteRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -44,6 +45,7 @@
 		slug="/appellate-procedure"
 		data={DATA_APPELLATE_PROCEDURE}
 		customClassDescriptionRule="!hidden"
+		customClassNoteRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />

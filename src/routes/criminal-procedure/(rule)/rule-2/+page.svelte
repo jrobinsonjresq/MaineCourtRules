@@ -1,12 +1,14 @@
 <script>
 	import Seo from '$lib/components/SEO.svelte';
 	import { fade } from 'svelte/transition';
+
+	const title = 'RULE 2. PURPOSE AND CONSTRUCTION';
 </script>
 
-<Seo title="RULE 2. PURPOSE AND CONSTRUCTION" />
+<Seo {title} />
 
 <div id="content-main" in:fade>
-	<h1 class="title">RULE 2. PURPOSE AND CONSTRUCTION</h1>
+	<h1 class="title">{title}</h1>
 	<div class="body">
 		<p>
 			&emsp; These Rules are intended to provide for the just determination of every proceeding

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { PROCEDURE_TYPE } from '../../types';
 
 	type Props = {
@@ -10,6 +10,7 @@
 		data: PROCEDURE_TYPE[];
 		customClassTableOfContentsRules?: string;
 		customClassDescriptionRule?: string;
+		customClassNoteRule?: string;
 		description?: Snippet;
 	};
 
@@ -19,8 +20,18 @@
 		data,
 		customClassTableOfContentsRules,
 		customClassDescriptionRule,
+		customClassNoteRule,
 		description
 	}: Props = $props();
+
+	$effect(() => {
+		page.url.pathname;
+		untrack(() => {
+			document
+				.querySelector('.active-tr')
+				?.scrollIntoView({ behavior: 'instant', block: 'nearest' });
+		});
+	});
 </script>
 
 <a href={slug}>
@@ -52,7 +63,7 @@
 										<tr
 											onclick={() => (rule.isNotLink ? null : goto(rslug))}
 											class={[
-												{ '!font-bold !text-black': isActive },
+												{ '!font-bold !text-black active-tr': isActive },
 												{ 'is-not-link': rule.isNotLink }
 											]}
 										>
@@ -60,7 +71,12 @@
 												<div class={isActive ? '-ml-3.5' : ''}>
 													<table>
 														<tbody>
-															<tr class={[{ 'is-not-link': rule.isNotLink }]}>
+															<tr
+																class={[
+																	{ '!font-bold !text-black': isActive },
+																	{ 'is-not-link': rule.isNotLink }
+																]}
+															>
 																<td class="whitespace-nowrap">
 																	{isActive ? '➤ ' : ''}{rule.id}.&nbsp;
 																</td>
@@ -69,7 +85,9 @@
 																		{rule.name}
 																	</p>
 																	{#if rule.note}
-																		<p class="whitespace-pre-line text-black/70 text-sm">
+																		<p
+																			class="whitespace-pre-line text-black/70 text-sm {customClassNoteRule}"
+																		>
 																			{rule.note}
 																		</p>
 																	{/if}

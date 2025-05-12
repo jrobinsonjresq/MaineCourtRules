@@ -529,7 +529,6 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 		name: 'APPEALS TO THE LAW COURT',
 		rules: [
 			{
-				isNotLink: true,
 				slug: 'rules-72-to-76b',
 				id: 'RULES 72 TO 76B',
 				name: 'REPLACED BY MAINE RULES OF APPELLATE PROCEDURE'
@@ -571,7 +570,6 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 				name: 'ELECTRONIC SOUND RECORDING'
 			},
 			{
-				isNotLink: true,
 				slug: 'rule-76i',
 				id: 'RULE 76I',
 				name: 'REPLACED BY MAINE RULES OF APPELLATE PROCEDURE'

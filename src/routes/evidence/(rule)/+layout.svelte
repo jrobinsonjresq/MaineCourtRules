@@ -22,6 +22,7 @@
 				slug="/evidence"
 				data={DATA_EVIDENCE}
 				customClassDescriptionRule="!hidden"
+				customClassNoteRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -40,6 +41,7 @@
 		slug="/evidence"
 		data={DATA_EVIDENCE}
 		customClassDescriptionRule="!hidden"
+		customClassNoteRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />

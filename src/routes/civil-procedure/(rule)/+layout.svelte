@@ -23,6 +23,7 @@
 				slug="/civil-procedure"
 				data={DATA_CIVIL_PROCEDURE}
 				customClassDescriptionRule="!hidden"
+				customClassNoteRule="!hidden"
 			/>
 		</div>
 	</div>
@@ -41,6 +42,7 @@
 		slug="/civil-procedure"
 		data={DATA_CIVIL_PROCEDURE}
 		customClassDescriptionRule="!hidden"
+		customClassNoteRule="!hidden"
 	/>
 </MobileTableOfContents>
 <ContentFontSettings />

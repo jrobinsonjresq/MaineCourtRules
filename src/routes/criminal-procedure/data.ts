@@ -122,13 +122,8 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 					'(a) Pleadings and Motions.\n(b) Motion Raising Defenses and Objections.\n(c) Motion In Limine.'
 			},
 			{
-				slug: 'rules-13',
-				id: 'RULE 13',
-				name: '[RESERVED]'
-			},
-			{
-				slug: 'rules-14',
-				id: 'RULE 14',
+				slug: 'rules-13-14',
+				id: 'RULES 13 AND 14',
 				name: '[RESERVED]'
 			},
 			{
@@ -174,13 +169,8 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 					'(a) Appearance required.\n(b) Participation.\n(c) Content of Discussions Inadmissible.\n(d) Agreement; Plea.\n(e) No Agreement; Subsequent Proceedings.\n(f) No Agreement; Inquiry Regarding Indictment.'
 			},
 			{
-				slug: 'rules-19',
-				id: 'RULE 19',
-				name: '[RESERVED]'
-			},
-			{
-				slug: 'rules-20',
-				id: 'RULE 20',
+				slug: 'rules-19-20',
+				id: 'RULE 19 AND 20',
 				name: '[RESERVED]'
 			}
 		]
@@ -329,7 +319,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 					'(d) Surrender of Defendant Following Automatic Termination of Stay.'
 			},
 			{
-				slug: 'rules-39',
+				slug: 'rule-39',
 				id: 'RULE 39',
 				name: '[RESERVED]'
 			}
@@ -767,6 +757,11 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 				slug: 'rule-99',
 				id: 'RULE 99',
 				name: 'HEARING; COURT FINDINGS; NEW TRIAL GRANTED OR DENIED'
+			},
+			{
+				slug: 'rules-100-to-104',
+				id: 'RULES 100 TO 104',
+				name: '[RESERVED]'
 			}
 		]
 	},
