@@ -81,12 +81,6 @@
 				<br>
 			</p>
 			<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>	
-			<p>	
-				<b>
-					** THIS SITE IS CURRENTLY UNDER CONSTRUCTION **
-				</b>
-			</p>
-		<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>
 			<p>
 				While reasonable care was used in transcribing these rules from PDF to web, errors may and probably do exist.
 				<br> 
@@ -96,7 +90,7 @@
 		</div>
 		<div class="w-[160px] h-px my-4 bg-gray-200 mx-auto"></div>
 			<p class="mt-3">
-				Direct corrections or comments to 
+				Direct comments to 
 				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700">courtrules@jrobinsonesq.com
 				</a>
 			</p>
