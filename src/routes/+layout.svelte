@@ -77,15 +77,14 @@
 		<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>
 		<div class="disclaimer">
 			<p class="text-balance max-w-lg mx-auto">
-				This site is not affiliated with the State of Maine Judicial Branch. 
-				<br>
+				This site is not affiliated with the State of Maine Judicial Branch. 	
 			</p>
-			<div class="w-[80px] h-px my-5 bg-gray-200 mx-auto"></div>	
+			<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>	
 			<p>
 				While reasonable care was used in transcribing these rules from PDF to web, errors may and probably do exist.
 				<br> 
 				Users are advised to consider verifying rule language using the 
-				<a href="https://www.courts.maine.gov/rules/index.html#procedural" style="text-decoration:underline;"> official publication</a>.
+				<a href="https://www.courts.maine.gov/rules/index.html#procedural" style="text-decoration:underline;"> official publications</a>.
 			</p>
 		</div>
 		<div class="w-[160px] h-px my-4 bg-gray-200 mx-auto"></div>
@@ -97,7 +96,7 @@
 		<div class="flex flex-col items-center pt-4">
 			<a href="https://jrobinsonesq.com">
 				<img src="/JREsq-stamp.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(50%,40px)]" />
-				<!-- <p class="font-semibold text-lg">J. Robinson Esq. PLLC</p> -->
+				<!-- <p>J. Robinson Esq. PLLC</p> -->
 			</a>
 		</div>
 		<br /><br />
