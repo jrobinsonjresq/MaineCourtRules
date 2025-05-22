@@ -46,10 +46,7 @@
 
 		<p>
 			&emsp;&emsp;&emsp;(D) correction or reduction of sentence under M.R.U. Crim. P. 35(a) or 35(c)
-		</p>
-
-		<p>
-			&emsp;is filed within 21 days after entry of judgment, a notice of appeal need not be filed
+			is filed within 21 days after entry of judgment, a notice of appeal need not be filed
 			within 21 days after entry of judgment. Instead, a notice of appeal may be filed at any time
 			after the entry of judgment but not later than 21 days after the entry of the order on the
 			motion. A notice of appeal so filed shall be treated as an appeal from both the judgment and
@@ -96,11 +93,7 @@
 
 		<p>
 			&emsp;&emsp;&emsp;(E) for reopening or reconsideration before the Public Utilities Commission
-			pursuant to its rules of practice
-		</p>
-
-		<p>
-			&emsp;is filed within the time allowed by statute or rule after entry of judgment, a notice of
+			pursuant to its rules of practice is filed within the time allowed by statute or rule after entry of judgment, a notice of
 			appeal need not be filed within 21 days after entry of judgment. Instead, a notice of appeal
 			may be filed at any time after the entry of judgment but not later than 21 days after the
 			entry of the order on the motion. A notice of appeal so filed shall be treated as an appeal
