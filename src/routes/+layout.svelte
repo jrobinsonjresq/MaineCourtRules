@@ -81,14 +81,15 @@
 			</p>
 			<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>	
 			<p>
-				While reasonable care was used in transcribing these rules from PDF to web, errors may and probably do exist.
+				While reasonable care was used in transcribing these rules from PDF to web, errors may exist.
 				<br> 
 				Users are advised to consider verifying rule language using the 
 				<a href="https://www.courts.maine.gov/rules/index.html#procedural" style="text-decoration:underline;"> official publications</a>.
 			</p>
 		</div>
 		<div class="w-[160px] h-px my-4 bg-gray-200 mx-auto"></div>
-			<p class="mt-3">
+		<div class="disclaimer">
+			<p class="text-balance max-w-lg mx-auto">
 				Direct comments to 
 				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700">courtrules@jrobinsonesq.com
 				</a>
