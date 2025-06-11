@@ -94,12 +94,7 @@
 				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700">courtrules@jrobinsonesq.com
 				</a>
 			</p>
-		<div class="flex flex-col items-center pt-4">
-			<a href="https://jrobinsonesq.com">
-				<img src="/JREsq-stamp.png" alt="J. Robinson Esq. PLLC" class="h-auto w-[min(50%,40px)]" />
-				<!-- <p>J. Robinson Esq. PLLC</p> -->
-			</a>
-		</div>
-		<br /><br />
+			</div>
+		<br>	
 	</footer>
 </div>
