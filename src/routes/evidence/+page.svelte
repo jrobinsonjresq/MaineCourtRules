@@ -5,11 +5,13 @@
 	import { DATA_EVIDENCE } from './data';
 </script>
 
-<Seo title="EVIDENCE" />
+<Seo title="MAINE RULES OF EVIDENCE" />
 
 <div id="content-structure" in:fade>
 	<div>
-		<TableOfContents title="EVIDENCE" slug="/evidence" data={DATA_EVIDENCE}>
+		<TableOfContents title="MAINE RULES OF EVIDENCE" 
+		slug="/evidence" 
+		data={DATA_EVIDENCE}>
 			{#snippet description()}
 				<p class="note">
 					Last reviewed and edited June 29, 2018

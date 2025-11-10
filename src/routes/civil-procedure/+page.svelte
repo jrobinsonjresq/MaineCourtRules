@@ -5,11 +5,11 @@
 	import { DATA_CIVIL_PROCEDURE } from './data';
 </script>
 
-<Seo title="CIVIL PROCEDURE" />
+<Seo title="MAINE RULES OF CIVIL PROCEDURE" />
 
 <div id="content-structure" in:fade>
 	<div>
-		<TableOfContents title="CIVIL PROCEDURE" slug="/civil-procedure" data={DATA_CIVIL_PROCEDURE}>
+		<TableOfContents title="MAINE RULES OF CIVIL PROCEDURE" slug="/civil-procedure" data={DATA_CIVIL_PROCEDURE}>
 			{#snippet description()}
 				<p class="note">
 					Last reviewed and edited September 24, 2024
