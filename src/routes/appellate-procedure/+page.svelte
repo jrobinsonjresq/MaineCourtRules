@@ -5,12 +5,17 @@
 	import { DATA_APPELLATE_PROCEDURE } from './data';
 </script>
 
-<Seo title="MAINE RULES OF APPELLATE PROCEDURE" />
+<Seo title="Maine Rules of Appellate Procedure" />
+
+<head>
+	<meta name='description' 
+	content='A digital republication of the Maine Rules of Appellate Procedure'>
+</head>
 
 <div id="content-structure" in:fade>
 	<div>
 		<TableOfContents
-			title="MAINE RULES OF APPELLATE PROCEDURE"
+			title="Maine Rules of Appellate Procedure"
 			slug="/appellate-procedure"
 			data={DATA_APPELLATE_PROCEDURE}
 		>

@@ -5,12 +5,12 @@
 	import { DATA_CRIMINAL_PROCEDURE } from './data';
 </script>
 
-<Seo title="CRIMINAL PROCEDURE" />
+<Seo title="Maine Rules of Criminal Procedure" />
 
 <div id="content-structure" in:fade>
 	<div>
 		<TableOfContents
-			title="CRIMINAL PROCEDURE"
+			title="Maine Rules of Criminal Procedure"
 			slug="/criminal-procedure"
 			data={DATA_CRIMINAL_PROCEDURE}
 		>

@@ -5,11 +5,19 @@
 	import { DATA_CIVIL_PROCEDURE } from './data';
 </script>
 
-<Seo title="MAINE RULES OF CIVIL PROCEDURE" />
+<Seo title="Maine Rules of Civil Procedure" />
+
+<head>
+	<meta name='description' 
+	content='A digital republication of the Maine Rules of Civil Procedure'>
+</head>
 
 <div id="content-structure" in:fade>
 	<div>
-		<TableOfContents title="MAINE RULES OF CIVIL PROCEDURE" slug="/civil-procedure" data={DATA_CIVIL_PROCEDURE}>
+		<TableOfContents 
+		title="Maine Rules of Civil Procedure" 
+		slug="/civil-procedure" 
+		data={DATA_CIVIL_PROCEDURE}>
 			{#snippet description()}
 				<p class="note">
 					Last reviewed and edited September 24, 2024
