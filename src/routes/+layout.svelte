@@ -59,7 +59,7 @@
 	<header id="header">
 		<div>
 			<a href="/">
-				<h1 class="title">Maine Court Rules</h1>
+				<h1 class="title">MAINE COURT RULES</h1>
 			</a>
 			<p class="tagline">
 				An unofficial republication maintained by <a
