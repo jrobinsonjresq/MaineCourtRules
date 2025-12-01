@@ -9,7 +9,8 @@
 
 <div id="content-structure" in:fade>
 	<div>
-		<TableOfContents title="Maine Rules of Evidence" 
+		<TableOfContents 
+			title="Maine Rules of Evidence" 
 		slug="/evidence" 
 		data={DATA_EVIDENCE}>
 			{#snippet description()}

@@ -65,7 +65,7 @@
 				An unofficial republication maintained by <a
 					href="https://jrobinsonesq.com/"
 					class="link"
-					target="_blank">John Robinson Jr.</a
+					target="_blank">John Robinson</a
 				>
 			</p>
 		</div>
