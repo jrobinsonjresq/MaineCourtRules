@@ -8,7 +8,13 @@
 		siteName?: string;
 		author?: string;
 	};
-	const { title = 'Maine Court Rules', description, image, siteName, author }: Props = $props();
+	const { 
+		title = 'Maine Court Rules', 
+		description = 'A republication of the Maine Court Rules in digital format (Civil Procedure, Appellate Procedure, Criminal Procedure, and Evidence)', 
+		image, 
+		siteName = 'Maine Court Rules (.org)', 
+		author = 'J. Robinson'
+	}: Props = $props();
 </script>
 
 <svelte:head>
@@ -25,7 +31,7 @@
 	<meta property="og:type" content="article" />
 	<meta property="og:title" content={title} />
 	<meta property="og:url" content={page.url.href} />
-	<meta name="twitter:card" content="summary_large_image" />
+	<!--meta name="twitter:card" content="summary_large_image" /-->
 	<meta name="twitter:title" content={title} />
 	{#if author}
 		<meta name="twitter:creator" content={author} />
