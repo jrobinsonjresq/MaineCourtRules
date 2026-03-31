@@ -28,7 +28,7 @@
 
 		<p>
 			&emsp;&emsp;(A) Evidence of specific instances of an alleged victim’s sexual behavior, if
-			offered to prove that someone other than the 18 defendant was the source of semen, injury, or
+			offered to prove that someone other than the defendant was the source of semen, injury, or
 			other physical evidence;
 		</p>
 
