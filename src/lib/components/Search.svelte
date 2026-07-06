@@ -46,7 +46,12 @@
 		const target = document.getElementById('search');
 		if (target) {
 			// @ts-expect-error - global registered by pagefind-ui.js
-			new window.PagefindUI({ element: target, showSubResults: true, resetStyles: false });
+			new window.PagefindUI({
+				element: target,
+				showSubResults: true,
+				resetStyles: false,
+				autofocus: true
+			});
 		}
 	}
 </script>
