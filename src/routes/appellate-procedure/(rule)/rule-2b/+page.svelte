@@ -46,17 +46,17 @@
 
 		<p>
 			&emsp;&emsp;&emsp;(D) correction or reduction of sentence under M.R.U. Crim. P. 35(a) or 35(c)
-			is filed within 21 days after entry of judgment, a notice of appeal need not be filed
-			within 21 days after entry of judgment. Instead, a notice of appeal may be filed at any time
-			after the entry of judgment but not later than 21 days after the entry of the order on the
-			motion. A notice of appeal so filed shall be treated as an appeal from both the judgment and
-			the order on the motion, even if the notice of appeal is filed before the trial court has
-			acted on the motion. If a notice of appeal is filed within 21 days after entry of judgment,
-			the subsequent timely filing of one of the motions listed in subparagraphs (A)-(D) does not
-			render ineffective the notice of appeal and preserves for review any claim of error in the
-			order on the motion. A notice of appeal so filed shall be treated as an appeal from both the
-			judgment and the order on the motion. This paragraph does not apply to any motion that is not
-			listed in subparagraphs (A)-(D).
+			is filed within 21 days after entry of judgment, a notice of appeal need not be filed within
+			21 days after entry of judgment. Instead, a notice of appeal may be filed at any time after
+			the entry of judgment but not later than 21 days after the entry of the order on the motion. A
+			notice of appeal so filed shall be treated as an appeal from both the judgment and the order
+			on the motion, even if the notice of appeal is filed before the trial court has acted on the
+			motion. If a notice of appeal is filed within 21 days after entry of judgment, the subsequent
+			timely filing of one of the motions listed in subparagraphs (A)-(D) does not render
+			ineffective the notice of appeal and preserves for review any claim of error in the order on
+			the motion. A notice of appeal so filed shall be treated as an appeal from both the judgment
+			and the order on the motion. This paragraph does not apply to any motion that is not listed in
+			subparagraphs (A)-(D).
 		</p>
 
 		<p>
@@ -93,18 +93,18 @@
 
 		<p>
 			&emsp;&emsp;&emsp;(E) for reopening or reconsideration before the Public Utilities Commission
-			pursuant to its rules of practice is filed within the time allowed by statute or rule after entry of judgment, a notice of
-			appeal need not be filed within 21 days after entry of judgment. Instead, a notice of appeal
-			may be filed at any time after the entry of judgment but not later than 21 days after the
-			entry of the order on the motion. A notice of appeal so filed shall be treated as an appeal
-			from both the judgment and the order on the motion, even if the notice of appeal is filed
-			before the trial court or the Public Utilities Commission has acted on the motion. If a notice
-			of appeal is filed within 21 days after entry of judgment, the subsequent timely filing of one
-			of the motions listed in subparagraphs (A)-(E) does not render ineffective the notice of
-			appeal and preserves for review any claim of error in the order on the motion. A notice of
-			appeal so filed shall be treated as an appeal from both the judgment and the order on the
-			motion. This paragraph does not apply to any motion that is not listed in subparagraphs
-			(A)-(E).
+			pursuant to its rules of practice is filed within the time allowed by statute or rule after
+			entry of judgment, a notice of appeal need not be filed within 21 days after entry of
+			judgment. Instead, a notice of appeal may be filed at any time after the entry of judgment but
+			not later than 21 days after the entry of the order on the motion. A notice of appeal so filed
+			shall be treated as an appeal from both the judgment and the order on the motion, even if the
+			notice of appeal is filed before the trial court or the Public Utilities Commission has acted
+			on the motion. If a notice of appeal is filed within 21 days after entry of judgment, the
+			subsequent timely filing of one of the motions listed in subparagraphs (A)-(E) does not render
+			ineffective the notice of appeal and preserves for review any claim of error in the order on
+			the motion. A notice of appeal so filed shall be treated as an appeal from both the judgment
+			and the order on the motion. This paragraph does not apply to any motion that is not listed in
+			subparagraphs (A)-(E).
 		</p>
 
 		<p>&emsp;(d) Extension of Time. Except when prohibited by statute:</p>

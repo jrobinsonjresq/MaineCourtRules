@@ -6,6 +6,7 @@
 	import type { LayoutProps } from './$types';
 	import { fade } from 'svelte/transition';
 	import LoadingIcon from '$lib/components/icon/LoadingIcon.svelte';
+	import Search from '$lib/components/Search.svelte';
 
 	const { children }: LayoutProps = $props();
 
@@ -56,7 +57,7 @@
 	</div>
 {/if}
 <div id="app">
-	<header id="header">
+	<header id="header" data-pagefind-ignore>
 		<div>
 			<a href="/">
 				<h1 class="title">MAINE COURT RULES</h1>
@@ -71,30 +72,41 @@
 		</div>
 	</header>
 
-	{@render children()}
+	<Search />
 
-	<footer id="footer">
+	<main data-pagefind-body>
+		{@render children()}
+	</main>
+
+	<footer id="footer" data-pagefind-ignore>
 		<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>
 		<div class="disclaimer">
 			<p class="text-balance max-w-lg mx-auto">
-				This site is not affiliated with the State of Maine Judicial Branch. 	
+				This site is not affiliated with the State of Maine Judicial Branch.
 			</p>
-			<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>	
+			<div class="w-[160px] h-px my-5 bg-gray-200 mx-auto"></div>
 			<p>
-				While reasonable care was used in transcribing these rules from PDF to web, errors may exist.
-				<br> 
-				Users are advised to consider verifying rule language using the 
-				<a href="https://www.courts.maine.gov/rules/index.html#procedural" style="text-decoration:underline;"> official publications</a>.
+				While reasonable care was used in transcribing these rules from PDF to web, errors may
+				exist.
+				<br />
+				Users are advised to consider verifying rule language using the
+				<a
+					href="https://www.courts.maine.gov/rules/index.html#procedural"
+					style="text-decoration:underline;"
+				>
+					official publications</a
+				>.
 			</p>
 		</div>
 		<div class="w-[160px] h-px my-4 bg-gray-200 mx-auto"></div>
 		<div class="disclaimer">
 			<p class="text-balance max-w-lg mx-auto">
-				Direct comments to 
-				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700">courtrules@jrobinsonesq.com
+				Direct comments to
+				<a href="mailto:courtrules@jrobinsonesq.com" class="link text-gray-700"
+					>courtrules@jrobinsonesq.com
 				</a>
 			</p>
-			</div>
-		<br>	
+		</div>
+		<br />
 	</footer>
 </div>

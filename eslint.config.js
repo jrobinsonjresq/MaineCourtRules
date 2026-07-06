@@ -31,6 +31,12 @@ export default ts.config(
 				parser: ts.parser,
 				svelteConfig
 			}
+		},
+		rules: {
+			// `$effect` bodies commonly read a value (e.g. `page.url.pathname;`) purely to
+			// register it as a tracked dependency before running the rest via `untrack()`.
+			// That's an intentional Svelte 5 runes idiom, not a forgotten expression.
+			'@typescript-eslint/no-unused-expressions': 'off'
 		}
 	}
 );

@@ -8,11 +8,11 @@
 		siteName?: string;
 		author?: string;
 	};
-	const { 
-		title = 'Maine Court Rules', 
-		description = 'A republication of the Maine Court Rules in digital format (Civil Procedure, Appellate Procedure, Criminal Procedure, and Evidence)', 
-		image, 
-		siteName = 'Maine Court Rules (.org)', 
+	const {
+		title = 'Maine Court Rules',
+		description = 'A republication of the Maine Court Rules in digital format (Civil Procedure, Appellate Procedure, Criminal Procedure, and Evidence)',
+		image,
+		siteName = 'Maine Court Rules (.org)',
 		author = 'J. Robinson'
 	}: Props = $props();
 </script>

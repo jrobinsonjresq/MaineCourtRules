@@ -73,7 +73,7 @@
 						onchange={(e) => onChangeFontFamily(e.currentTarget.value)}
 						bind:value={contentFontSettingStore.family}
 					>
-						{#each optionsFontFamily as f}
+						{#each optionsFontFamily as f (f.label)}
 							<option value={f.value}>{f.label}</option>
 						{/each}
 					</select>
@@ -85,7 +85,7 @@
 						onchange={(e) => onChangeFontSize(e.currentTarget.value)}
 						bind:value={contentFontSettingStore.size}
 					>
-						{#each optionsFontSize as f, i}
+						{#each optionsFontSize as f, i (f.label)}
 							<option value={i}>{f.label}</option>
 						{/each}
 					</select>

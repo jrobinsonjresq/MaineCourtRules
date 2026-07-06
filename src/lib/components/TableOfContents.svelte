@@ -9,9 +9,9 @@
 		slug: string;
 		data: PROCEDURE_TYPE[];
 		customClassTableOfContentsRules?: string;
-		customClassDescriptionRule?: string;
 		customClassNoteRule?: string;
 		description?: Snippet;
+		isPageTitle?: boolean;
 	};
 
 	const {
@@ -19,9 +19,9 @@
 		slug,
 		data,
 		customClassTableOfContentsRules,
-		customClassDescriptionRule,
 		customClassNoteRule,
-		description
+		description,
+		isPageTitle = false
 	}: Props = $props();
 
 	$effect(() => {
@@ -35,12 +35,12 @@
 </script>
 
 <a href={slug}>
-	<h1 class="toc-title">{title}</h1>
+	<h1 class="toc-title" data-pagefind-meta={isPageTitle ? 'title' : undefined}>{title}</h1>
 </a>
 {@render description?.()}
 <table class="table-of-contents">
 	<tbody>
-		{#each data as c}
+		{#each data as c (c.id)}
 			<tr>
 				<td class="">
 					<div>
@@ -57,7 +57,7 @@
 						{#if c.rules && c.rules.length > 0}
 							<table class="table-of-contents-rules ml-5 {customClassTableOfContentsRules}">
 								<tbody>
-									{#each c.rules as rule}
+									{#each c.rules as rule (rule.slug)}
 										{@const rslug = `${slug}/${rule.slug}`}
 										{@const isActive = rslug === page.url.pathname.replace(/\/$/, '')}
 										<tr
@@ -96,13 +96,6 @@
 														</tbody>
 													</table>
 												</div>
-												<!-- {#if rule.description}
-													<p
-														class="whitespace-pre-line text-black/70 text-sm ml-4 {customClassDescriptionRule}"
-													>
-														{rule.description}
-													</p>
-												{/if} -->
 											</td>
 										</tr>
 									{/each}
