@@ -106,6 +106,9 @@
 					>courtrules@jrobinsonesq.com
 				</a>
 			</p>
+			<p class="text-balance max-w-lg mx-auto mt-2">
+				<a href="/changelog" class="link text-gray-700">Content changelog</a>
+			</p>
 		</div>
 		<br />
 	</footer>

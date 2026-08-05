@@ -8,7 +8,7 @@
 	slug="/civil-procedure"
 	data={DATA_CIVIL_PROCEDURE}
 	reviewedNote={[
-		'Last reviewed and edited September 24, 2024',
-		'Includes amendments effective September 23, 2024'
+		'Last reviewed and edited May 14, 2026',
+		'Includes amendments effective June 1, 2026'
 	]}
 />

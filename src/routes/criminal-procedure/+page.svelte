@@ -8,7 +8,7 @@
 	slug="/criminal-procedure"
 	data={DATA_CRIMINAL_PROCEDURE}
 	reviewedNote={[
-		'Last reviewed and edited May 3, 2017',
-		'Including amendments effective April 4, 2017'
+		'Last reviewed and edited April 16, 2025',
+		'Including amendments effective May 1, 2025'
 	]}
 />

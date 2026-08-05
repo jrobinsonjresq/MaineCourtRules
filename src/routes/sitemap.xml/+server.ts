@@ -18,6 +18,7 @@ const PROCEDURES: { slug: string; data: PROCEDURE_TYPE[] }[] = [
 export function GET() {
 	const paths = [
 		'/',
+		'/changelog',
 		...PROCEDURES.flatMap(({ slug, data }) => [
 			slug,
 			...data.flatMap((chapter) =>
