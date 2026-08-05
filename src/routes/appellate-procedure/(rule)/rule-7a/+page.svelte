@@ -11,7 +11,7 @@
 	<h1 class="title">{title}</h1>
 	<div class="body">
 		<p>
-			&emsp;(a) Brief ofthe Appellant. (1) The brief of the appellant shall contain, unless
+			&emsp;(a) Brief of the Appellant. (1) The brief of the appellant shall contain, unless
 			otherwise indicated, the following sections under appropriate headings and in the order here
 			indicated:
 		</p>

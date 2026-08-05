@@ -16,16 +16,18 @@
 			divorce, annulment, judicial separation, paternity or parentage, parental rights and
 			responsibilities, child support, guardianship, adoption, name change, emancipation, visitation
 			rights of grandparents, and any post-judgment motions arising from these actions. In addition,
-			Rule 126 establishes the procedure to be used in child protection cases when there is a
-			Probate Court case involving the same child or children that must be transferred to the
-			District Court. The District Court shall have exclusive jurisdiction over such actions, except
-			that (1) any issue on which there is a constitutional right to a trial by jury may be heard
-			and decided by a jury in the Superior Court upon a proper and timely request for transfer in
-			accordance with Rule 76, and (2) the Superior Court may continue to hear post-judgment motions
-			in actions that were pending or concluded in the Superior Court on or before December 31, 2000
-			and have not been transferred to the District Court. Reference to the court within this
-			chapter includes District Court Judges, Superior Court Justices, and Family Law Magistrates,
-			unless otherwise specified.
+			Rule 101(c) applies to minor plaintiffs in protection from abuse cases, and Rule 129
+			establishes the procedure to be used in child protection cases when a child who is in the
+			custody of the Department of Health and Human Services is placed in a children’s residential
+			treatment program that qualifies as a Qualified Residential Treatment Program. The District
+			Court shall have exclusive jurisdiction over such actions, except that (1) any issue on which
+			there is a constitutional right to a trial by jury may be heard and decided by a jury in the
+			Superior Court upon a proper and timely request for transfer in accordance with Rule 76, and
+			(2) the Superior Court may continue to hear post-judgment motions in actions that were pending
+			or concluded in the Superior Court on or before December 31, 2000 and have not been
+			transferred to the District Court. Reference to the court within this chapter includes
+			District Court Judges, Superior Court Justices, and Family Law Magistrates, unless otherwise
+			specified.
 		</p>
 
 		<p>

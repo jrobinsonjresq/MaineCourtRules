@@ -126,12 +126,12 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-411',
 				id: 'RULE	411',
-				name: 'LIABILITY	INSURANCE.'
+				name: 'LIABILITY	INSURANCE'
 			},
 			{
 				slug: 'rule-412',
 				id: 'RULE	412',
-				name: 'SEX-OFFENSE	 CASES:	 THE	 VICTIM’S	 SEXUAL	 BEHAVIOR	 OR	PREDISPOSITION.'
+				name: 'SEX-OFFENSE	 CASES:	 THE	 VICTIM’S	 SEXUAL	 BEHAVIOR	 OR	PREDISPOSITION'
 			},
 			{
 				slug: 'rule-413',
@@ -157,7 +157,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-503',
 				id: 'RULE	503',
-				name: 'HEALTH	 CARE	 PROFESSIONAL–,	 MENTAL	 HEALTH	PROFESSIONAL–, AND	 LICENSED	 COUNSELING	PROFESSIONAL-PATIENT	PRIVILEGE'
+				name: 'HEALTH	 CARE	 PROFESSIONAL,	 MENTAL	 HEALTH	PROFESSIONAL, AND	 LICENSED	 COUNSELING	PROFESSIONAL	PATIENT	PRIVILEGE'
 			},
 			{
 				slug: 'rule-504',
@@ -283,7 +283,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-613',
 				id: 'RULE 613',
-				name: 'WITNESS’S	PRIOR	STATEMENTS'
+				name: 'WITNESS’S	PRIOR	STATEMENT'
 			},
 			{
 				slug: 'rule-614',
@@ -334,7 +334,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-706',
 				id: 'RULE	706',
-				name: 'COURT - APPOINTED	EXPERT	WITNESSES'
+				name: 'COURT-APPOINTED	EXPERT	WITNESSES'
 			}
 		]
 	},
@@ -360,7 +360,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-804',
 				id: 'RULE	804',
-				name: 'EXCEPTIONS	 to	 THE	 RULE	 AGAINST	 HEARSAY—WHEN	 THE DECLARANT	IS	UNAVAILABLE	AS	A	WITNESS'
+				name: 'EXCEPTIONS	 TO	 THE	 RULE	 AGAINST	 HEARSAY—WHEN	 THE DECLARANT	IS	UNAVAILABLE	AS	A	WITNESS'
 			},
 			{
 				slug: 'rule-805',
@@ -391,7 +391,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-903',
 				id: 'RULE	903',
-				name: 'SUBSCRIBING WITNESS’ TESTIMONY	UNNECESSARY'
+				name: 'SUBSCRIBING WITNESS’S TESTIMONY	UNNECESSARY'
 			}
 		]
 	},
@@ -412,7 +412,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-1003',
 				id: 'RULE	1003',
-				name: 'RESERVED'
+				name: 'RESERVED.'
 			},
 			{
 				slug: 'rule-1004',
@@ -437,7 +437,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-1008',
 				id: 'RULE	1008',
-				name: 'FUNCTIONS	OF	COURT	AND	JURY'
+				name: 'FUNCTIONS	OF	THE	COURT	AND	JURY'
 			}
 		]
 	},

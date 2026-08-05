@@ -2,7 +2,7 @@
 	import Seo from '$lib/components/SEO.svelte';
 	import { fade } from 'svelte/transition';
 
-	const title = 'RULE 25. INABILITY OF A JUDGE1 TO PROCEED; RECUSAL';
+	const title = 'RULE 25. INABILITY OF A JUDGE TO PROCEED; RECUSAL';
 </script>
 
 <Seo {title} />
@@ -53,7 +53,7 @@
 		</p>
 
 		<p>
-			1 As used in this rule, “judge” refers to a judge of the District Court, a justice of the
+			As used in this rule, “judge” refers to a judge of the District Court, a justice of the
 			Superior Court, or a justice of the Supreme Judicial Court.
 		</p>
 

@@ -28,7 +28,7 @@
 			2B(c)(2) is filed, the trial court clerk shall not transmit the trial court record to the
 			Clerk of the Law Court until the trial court has acted on the motion. The trial court clerk
 			shall file the trial court record with the Clerk of the Law Court no later than 7 days after
-			the entry of the order on that postjudgment motion.
+			the entry of the order on that post-judgment motion.
 		</p>
 
 		<p>

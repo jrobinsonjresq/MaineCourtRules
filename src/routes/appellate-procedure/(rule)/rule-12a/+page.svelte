@@ -77,7 +77,7 @@
 			&emsp;&emsp;Any order entered by the Clerk of the Law Court, pursuant to paragraphs 1, 1-A, 2,
 			3, or 4 above may be reviewed by a single justice of the Law Court upon the filing of a motion
 			for review, filed pursuant to M.R. App. P. 10, within 7 days after the entry of the Clerk’s
-			order from which review is sought
+			order from which review is sought.
 		</p>
 	</div>
 </div>

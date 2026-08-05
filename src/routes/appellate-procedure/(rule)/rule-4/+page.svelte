@@ -35,8 +35,8 @@
 			filed or is due to be filed, whichever is earlier, a cross-appellant may dismiss the
 			cross-appellant’s appeal by filing with the Clerk of the Law Court a written dismissal signed
 			by the cross-appellant or the cross-appellant’s attorney. After the date on which the
-			cross-appellant’s brief is filed or is due to be filed, a crossappeal may be dismissed only by
-			stipulation pursuant to paragraph (a)(3) of this Rule.
+			cross-appellant’s brief is filed or is due to be filed, a cross-appeal may be dismissed only
+			by stipulation pursuant to paragraph (a)(3) of this Rule.
 		</p>
 
 		<p>

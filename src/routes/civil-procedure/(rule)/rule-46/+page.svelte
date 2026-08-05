@@ -19,7 +19,10 @@
 		<p>
 			&emsp;Exceptions to rulings or orders of the court shall not be made. It is sufficient that a
 			party, at the time the ruling or order of the court is made or sought, makes known to the
-			court the action which the party desires the court
+			court the action which the party desires the court to take or the party’s objection to the
+			action of the court and the grounds therefor; but if a party has no opportunity to object to a
+			ruling or order at the time it is made, the absence of an objection does not thereafter
+			prejudice that party.
 		</p>
 	</div>
 </div>

@@ -2,7 +2,7 @@
 	import Seo from '$lib/components/SEO.svelte';
 	import { fade } from 'svelte/transition';
 
-	const title = 'RULE 903. SUBSCRIBING WITNESS’S TESTIMONY';
+	const title = 'RULE 903. SUBSCRIBING WITNESS’S TESTIMONY UNNECESSARY';
 </script>
 
 <Seo {title} />

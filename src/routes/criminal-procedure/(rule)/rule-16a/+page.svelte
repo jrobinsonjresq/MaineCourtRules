@@ -107,7 +107,7 @@
 			and the grounds for each opinion.
 		</p>
 
-		<p>&emsp;&emsp;2) Order Permitting Discovery of the Person of the Defendant.</p>
+		<p>&emsp;&emsp;(2) Order Permitting Discovery of the Person of the Defendant.</p>
 
 		<p>&emsp;&emsp;&emsp;(A) Upon motion and notice the court may order a defendant to</p>
 

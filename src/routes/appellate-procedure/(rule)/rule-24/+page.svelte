@@ -28,11 +28,12 @@
 		<p>&emsp;(b) [Reserved]</p>
 
 		<p>
-			&emsp;(c) Report ofInterlocutory Rulings. If the trial court is of the opinion that a question
-			of law involved in an interlocutory order or ruling made by it ought to be determined by the
-			Law Court before any further proceedings are taken, it may on motion of the aggrieved party
-			report the case to the Law Court for that purpose and stay all further proceedings except such
-			as are necessary to preserve the rights of the parties without making any decision therein.
+			&emsp;(c) Report of Interlocutory Rulings. If the trial court is of the opinion that a
+			question of law involved in an interlocutory order or ruling made by it ought to be determined
+			by the Law Court before any further proceedings are taken, it may on motion of the aggrieved
+			party report the case to the Law Court for that purpose and stay all further proceedings
+			except such as are necessary to preserve the rights of the parties without making any decision
+			therein.
 		</p>
 
 		<p>

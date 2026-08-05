@@ -102,7 +102,7 @@
 		</p>
 
 		<p>
-			&emsp;(d) (1) Duty of Reporter to Prepare and File Transcript of Proceeding Subjectto Appeal.
+			&emsp;(d) (1) Duty of Reporter to Prepare and File Transcript of Proceeding Subject to Appeal.
 			Unless the Law Court otherwise directs, within 56 days after the date of the filing of the
 			notice of appeal and transcript order form, the reporter shall prepare and file a transcript
 			of the hearing that is the subject of the appeal, if a hearing on the matter was held and

@@ -42,9 +42,11 @@
 
 		<p>
 			&emsp;(c) Minor as a Party. Notwithstanding the provisions of Rule 17(b), a minor party to any
-			action under this chapter need not be represented by next friend, guardian ad litem, or other
-			fiduciary, unless the court so orders. Nothing in this rule shall be construed to change the
-			current and limited matters in which a minor may be a party to the action.
+			action under this chapter including, for purposes of this subdivision, protection from abuse
+			cases, need not be represented by next friend, guardian ad litem, or other fiduciary at the
+			time of filing or thereafter, unless the court so orders. Nothing in this rule shall be
+			construed to change the current and limited matters in which a minor may be a party to the
+			action.
 		</p>
 	</div>
 </div>

@@ -63,9 +63,9 @@
 		<p>
 			&emsp;(d) Duty of Reporter to Prepare and File Sentencing Transcript. Unless the Law Court
 			otherwise directs, within 42 days after the date of filing of the application to allow appeal
-			of sentence, with notice provided by the datestamped copy of the application from the clerk of
-			the court in which sentence was imposed, the court reporter shall file the transcript of the
-			sentencing hearing with the Clerk of the Law Court.
+			of sentence, with notice provided by the date-stamped copy of the application from the clerk
+			of the court in which sentence was imposed, the court reporter shall file the transcript of
+			the sentencing hearing with the Clerk of the Law Court.
 		</p>
 
 		<p>

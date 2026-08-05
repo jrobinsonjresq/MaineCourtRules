@@ -97,5 +97,13 @@
 			declarant was related to the person by blood, adoption, or marriage or was so intimately
 			associated with the person’s family that the declarant’s information is likely to be accurate.
 		</p>
+
+		<p>&emsp;(5) [Reserved]</p>
+
+		<p>
+			&emsp;(6) Statement Offered Against a Party that Wrongfully Caused the Declarant’s
+			Unavailability. A statement offered against a party that engaged in or encouraged wrongdoing
+			that caused the declarant’s unavailability as a witness and did so intending that result.
+		</p>
 	</div>
 </div>

@@ -183,7 +183,7 @@
 
 		<p>
 			&emsp;Nothing herein shall be construed to abolish or limit any means for obtaining
-			dissolution, modification or discharge of an attachment that is otherwise available by law
+			dissolution, modification or discharge of an attachment that is otherwise available by law.
 		</p>
 
 		<p>

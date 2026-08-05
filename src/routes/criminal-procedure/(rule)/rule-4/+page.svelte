@@ -95,7 +95,59 @@
 			that it shall summon the defendant to appear before the court at a stated time and place.
 		</p>
 
-		<p>&emsp;(e) Management of Electronic or Paper Arrest Warrant.</p>
+		<p>
+			&emsp;(e) Arrest Warrant Request Made by Applicant Outside the Presence of the Court or
+			Justice of the Peace.
+		</p>
+
+		<p>
+			&emsp;&emsp;(1) In General. The court or justice of the peace may, upon request of the
+			applicant, allow an arrest warrant request to be made outside the presence of the court or
+			justice of the peace if the court or justice of the peace determines it to be a reasonable
+			request under the circumstances.
+		</p>
+
+		<p>
+			&emsp;&emsp;(2) Procedures to be Applied. If the court or justice of the peace allows the
+			applicant to make the arrest warrant request outside the presence of the court or justice of
+			the peace the following procedures apply:
+		</p>
+
+		<p>
+			&emsp;&emsp;&emsp;(A) The request must be in the form of a written affidavit transmitted by
+			reliable electronic means to the court or justice of the peace. The contents of the affidavit
+			must conform to Rule 4(d). The applicant, by telephone or other reliable electronic means,
+			must attest to its contents, and the court or justice of the peace must acknowledge the
+			attestation in writing on the affidavit. Before ruling on the request, the court or justice of
+			the peace may hear evidence under oath or affirmation by telephone or other reliable means
+			that shall be taken down by a court reporter or recording equipment, or otherwise recorded in
+			a manner that is capable of producing a record adequate for purposes of review.
+		</p>
+
+		<p>
+			&emsp;&emsp;&emsp;(B) In addition to the written affidavit the applicant shall provide a
+			charging instrument and transmit it by reliable electronic means to the court or the justice
+			of the peace. The contents of the warrant must conform to Rule 4(d). The transmission received
+			by the court or justice of the peace may serve as the original.
+		</p>
+
+		<p>
+			&emsp;&emsp;&emsp;(C) If the court or justice of the peace is satisfied that there is probable
+			cause to believe that the grounds for the arrest exist, the court or justice of the peace
+			shall sign the proposed arrest warrant or a modified version, enter the date and time of
+			issuance on the warrant, and transmit it by reliable electronic means to the applicant. The
+			applicant shall promptly provide a copy of the arrest warrant to the prosecutorial office
+			(District Attorney or Attorney General) with jurisdiction over the charges designated in the
+			warrant.
+		</p>
+
+		<p>
+			&emsp;&emsp;(3) Suppression Limited. Absent a finding of bad faith, evidence obtained from a
+			warrant issued under this Rule is not subject to suppression on the ground that issuing the
+			warrant in this manner was unreasonable under the circumstances.
+		</p>
+
+		<p>&emsp;(f) Management of Electronic or Paper Arrest Warrant.</p>
 
 		<p>
 			&emsp;&emsp;(1) Electronic Arrest Warrant and Recall Order. Electronic arrest warrants, and
@@ -153,7 +205,7 @@
 			standards issued pursuant to that chapter.
 		</p>
 
-		<p>&emsp;(f) Execution of Electronic or Paper Arrest Warrant or Service of Summons.</p>
+		<p>&emsp;(g) Execution of Electronic or Paper Arrest Warrant or Service of Summons.</p>
 
 		<p>
 			&emsp;&emsp;(1) By Whom. The electronic arrest warrant or paper arrest warrant shall be
@@ -203,7 +255,7 @@
 			authorize a bench warrant.
 		</p>
 
-		<p>&emsp;(g) Return of Electronic or Paper Arrest Warrant or Summons.</p>
+		<p>&emsp;(h) Return of Electronic or Paper Arrest Warrant or Summons.</p>
 
 		<p>
 			&emsp;&emsp;(1) Warrant. The officer executing an electronic arrest warrant shall make a

@@ -35,7 +35,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 				id: 'RULE 4',
 				name: 'ARREST WARRANT OR SUMMONS',
 				description:
-					'(a) Definitions.\n(b) Grounds for Issuance of Arrest Warrant or Summons.\n(c) Who May Issue Arrest Warrant or Summons.\n(d) Content of Arrest Warrant or Summons.\n(e) Management of Electronic or Paper Arrest Warrant.\n(f) Execution of Electronic or Paper Arrest Warrant or Service of Summons.\n(g) Return of Electronic or Paper Arrest Warrant or Summons.'
+					'(a) Definitions.\n(b) Grounds for Issuance of Arrest Warrant or Summons.\n(c) Who May Issue Arrest Warrant or Summons.\n(d) Content of Arrest Warrant or Summons.\n(e) Arrest Warrant Request Made by Applicant Outside the Presence of the Court or Justice of the Peace.\n(f) Management of Electronic or Paper Arrest Warrant.\n(g) Execution of Electronic or Paper Arrest Warrant or Service of Summons.\n(h) Return of Electronic or Paper Arrest Warrant or Summons.'
 			},
 			{
 				slug: 'rule-4a',
@@ -228,8 +228,8 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-27',
 				id: 'RULE 27',
-				name: 'RECORDING AND TRANSCRIPTS OF PROCEEDINGS',
-				description: '(a) Proceedings Recorded.\n(b) Preservation of Record.\n(c) Expenses.'
+				name: 'ELECTRONIC SOUND RECORDING AND TRANSCRIPTION OF PROCEEDINGS',
+				description: '(a) Proceedings Recorded.\n(b) Expenses.'
 			},
 			{
 				slug: 'rule-28',
@@ -294,7 +294,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-36',
 				id: 'RULE 36',
-				name: 'APPEAL; PETITIONS',
+				name: 'APPEALS; PETITIONS',
 				description:
 					'(a) Limited Review by Appeal or Petition in the Unified Criminal Docket.\n' +
 					'(b) De Novo Review of Preconviction Bail Set by Judicial Officer for a Crime Bailable as of Right.\n' +
@@ -598,7 +598,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-69a',
 				id: 'RULE 69A',
-				name: 'ASSIGNED JUDGE OR JUSTICE',
+				name: 'ASSIGNED JUSTICE OR JUDGE',
 				description:
 					'(a) Assignment by Chief Justice of the Superior Court or by Designee.\n' +
 					'(b) Assignment of Trial Justice or Judge.\n' +
@@ -628,7 +628,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-71a',
 				id: 'RULE 71A',
-				name: 'FILING A RESPONSE SEEKING DISMISSAL; TIMELY DISPOSITION BY ASSIGNED JUSTICE'
+				name: 'FILING A RESPONSE SEEKING DISMISSAL; TIMELY DISPOSITION BY THE COURT'
 			},
 			{
 				slug: 'rule-72',
@@ -645,7 +645,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			{
 				slug: 'rule-73',
 				id: 'RULE 73',
-				name: 'EVIDENTIARY HEARING, BRIEFS AND ARGUMENTS',
+				name: 'EVIDENTIARY HEARING, BRIEFS, AND ARGUMENTS',
 				description:
 					'(a) Evidentiary Hearing.\n' +
 					'(b) Time for Briefs When No Hearing.\n' +
