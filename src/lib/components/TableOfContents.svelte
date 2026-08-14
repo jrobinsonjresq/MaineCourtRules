@@ -24,6 +24,8 @@
 		isPageTitle = false
 	}: Props = $props();
 
+	const procedureUrl = $derived(`${slug}/`);
+
 	$effect(() => {
 		page.url.pathname;
 		untrack(() => {
@@ -34,7 +36,7 @@
 	});
 </script>
 
-<a href={slug}>
+<a href={procedureUrl}>
 	<h1 class="toc-title" data-pagefind-meta={isPageTitle ? 'title' : undefined}>{title}</h1>
 </a>
 {@render description?.()}
@@ -58,8 +60,8 @@
 							<table class="table-of-contents-rules ml-5 {customClassTableOfContentsRules}">
 								<tbody>
 									{#each c.rules as rule (rule.slug)}
-										{@const rslug = `${slug}/${rule.slug}`}
-										{@const isActive = rslug === page.url.pathname.replace(/\/$/, '')}
+										{@const rslug = `${slug}/${rule.slug}/`}
+										{@const isActive = rslug === `${page.url.pathname.replace(/\/$/, '')}/`}
 										<tr
 											onclick={() => (rule.isNotLink ? null : goto(rslug))}
 											class={[

@@ -15,10 +15,14 @@
 		siteName = 'Maine Court Rules (.org)',
 		author = 'J. Robinson'
 	}: Props = $props();
+
+	const siteUrl = 'https://mainecourtrules.org';
+	const canonicalUrl = $derived(`${siteUrl}${page.url.pathname}`);
 </script>
 
 <svelte:head>
 	<title>{title}</title>
+	<link rel="canonical" href={canonicalUrl} />
 	{#if description}
 		<meta name="description" content={description} />
 		<meta property="og:description" content={description} />
@@ -30,7 +34,7 @@
 	{/if}
 	<meta property="og:type" content="article" />
 	<meta property="og:title" content={title} />
-	<meta property="og:url" content={page.url.href} />
+	<meta property="og:url" content={canonicalUrl} />
 	<!--meta name="twitter:card" content="summary_large_image" /-->
 	<meta name="twitter:title" content={title} />
 	{#if author}

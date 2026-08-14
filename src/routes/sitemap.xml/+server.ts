@@ -18,11 +18,11 @@ const PROCEDURES: { slug: string; data: PROCEDURE_TYPE[] }[] = [
 export function GET() {
 	const paths = [
 		'/',
-		'/changelog',
+		'/changelog/',
 		...PROCEDURES.flatMap(({ slug, data }) => [
-			slug,
+			`${slug}/`,
 			...data.flatMap((chapter) =>
-				chapter.rules.filter((rule) => !rule.isNotLink).map((rule) => `${slug}/${rule.slug}`)
+				chapter.rules.filter((rule) => !rule.isNotLink).map((rule) => `${slug}/${rule.slug}/`)
 			)
 		])
 	];

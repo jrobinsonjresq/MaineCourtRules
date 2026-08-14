@@ -29,7 +29,7 @@
 	<div class="w-full">
 		<div id="breadcrumb" in:fade>
 			<a href="/">HOME</a> <span class="arrow">&raquo;</span>
-			<a href={slug}>{title}</a> <span class="arrow">&raquo;</span>
+			<a href={`${slug}/`}>{title}</a> <span class="arrow">&raquo;</span>
 			<span data-pagefind-meta="title">{currentRule?.id}. {currentRule?.name}</span>
 		</div>
 		{@render children()}
