@@ -7,8 +7,17 @@
 	import { fade } from 'svelte/transition';
 	import LoadingIcon from '$lib/components/icon/LoadingIcon.svelte';
 	import Search from '$lib/components/Search.svelte';
+	import { CHANGELOG } from '$lib/changelog';
 
 	const { children }: LayoutProps = $props();
+	const latestChangelogDate = new Date(`${CHANGELOG[0].date}T00:00:00`).toLocaleDateString(
+		'en-US',
+		{
+			year: 'numeric',
+			month: 'short',
+			day: 'numeric'
+		}
+	);
 
 	let intvalLoad: ReturnType<typeof setInterval>;
 	$effect(() => {
@@ -106,8 +115,10 @@
 					>courtrules@jrobinsonesq.com
 				</a>
 			</p>
-			<p class="text-balance max-w-lg mx-auto mt-2">
-				<a href="/changelog/" class="link text-gray-700">Content changelog</a>
+			<p class="text-balance max-w-lg mx-auto mt-2 text-xs font-sans">
+				<a href="/changelog/" class="link text-gray-700"
+					>Content changelog (last updated {latestChangelogDate})</a
+				>
 			</p>
 		</div>
 		<br />
