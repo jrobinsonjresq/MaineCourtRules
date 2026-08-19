@@ -1,5 +1,9 @@
 import type { PROCEDURE_TYPE } from '../../types';
 
+/** Date the bulk of this procedure's rule text was last published.
+ *  Individual rules override it with their own `lastmod`. */
+export const LASTMOD_APPELLATE_PROCEDURE = '2025-05-12';
+
 export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 	{
 		id: 'I',
@@ -42,6 +46,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-2b',
+				lastmod: '2026-07-06',
 				id: 'RULE 2B',
 				name: 'TIME FOR APPEAL'
 			},
@@ -57,6 +62,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-4',
+				lastmod: '2026-08-05',
 				id: 'RULE 4',
 				name: 'DISMISSAL OF THE APPEAL'
 			},
@@ -67,6 +73,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-6',
+				lastmod: '2026-08-05',
 				id: 'RULE 6',
 				name: 'FILING THE RECORD WITH THE LAW COURT'
 			},
@@ -77,6 +84,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-7a',
+				lastmod: '2026-08-05',
 				id: 'RULE 7A',
 				name: 'BRIEFS: FORM AND CONTENT'
 			},
@@ -107,6 +115,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-12a',
+				lastmod: '2026-08-05',
 				id: 'RULE 12A',
 				name: 'THE CLERK OF THE LAW COURT'
 			},
@@ -138,11 +147,13 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 		rules: [
 			{
 				slug: 'rule-19',
+				lastmod: '2026-08-05',
 				id: 'RULE 19',
 				name: 'DISCRETIONARY CRIMINAL APPEALS'
 			},
 			{
 				slug: 'rule-20',
+				lastmod: '2026-08-05',
 				id: 'RULE 20',
 				name: 'APPEAL OF SENTENCE'
 			},
@@ -163,6 +174,7 @@ export const DATA_APPELLATE_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-24',
+				lastmod: '2026-08-05',
 				id: 'RULE 24',
 				name: 'REPORT OF CASES'
 			},

@@ -1,5 +1,9 @@
 import type { PROCEDURE_TYPE } from '../../types';
 
+/** Date the bulk of this procedure's rule text was last published.
+ *  Individual rules override it with their own `lastmod`. */
+export const LASTMOD_CIVIL_PROCEDURE = '2025-05-12';
+
 export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 	{
 		id: 'I',
@@ -33,6 +37,7 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-4a',
+				lastmod: '2026-08-05',
 				id: 'RULE 4A',
 				name: 'ATTACHMENT'
 			},
@@ -315,6 +320,7 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 
 			{
 				slug: 'rule-46',
+				lastmod: '2026-08-05',
 				id: 'RULE 46',
 				name: 'PRESERVING OBJECTIONS'
 			},
@@ -697,6 +703,7 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 		rules: [
 			{
 				slug: 'rule-100',
+				lastmod: '2026-08-05',
 				id: 'RULE 100',
 				name: 'SCOPE OF THE FAMILY DIVISION RULES'
 			},
@@ -707,6 +714,7 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-101',
+				lastmod: '2026-08-05',
 				id: 'RULE 101',
 				name: 'COMMENCEMENT OF ACTION'
 			},
@@ -842,11 +850,13 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-126',
+				lastmod: '2026-08-05',
 				id: 'RULE 126',
 				name: 'PROBATE MATTERS IN THE DISTRICT COURT'
 			},
 			{
 				slug: 'rule-127',
+				lastmod: '2026-08-05',
 				id: 'RULE 127',
 				name: 'PROTECTION FROM ABUSE CASES'
 			},

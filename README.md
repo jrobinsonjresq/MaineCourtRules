@@ -159,8 +159,11 @@ wrapper around the shared `$lib/components/ProcedureLanding.svelte` component.
 
    - `(rule)/rule-*/+page.svelte`: One subfolder per rule, same as any existing procedure
 
-3. Add the new procedure's `{ slug, data }` to the `PROCEDURES` list in
-   `src/routes/sitemap.xml/+server.ts` so its pages are included in the sitemap
+3. Export a `LASTMOD_<PROCEDURE>` constant from the new `data.ts` (an ISO `yyyy-mm-dd`
+   date covering the bulk of its rule text), then add the procedure's
+   `{ slug, data, lastmod }` to the `PROCEDURES` list in
+   `src/routes/sitemap.xml/+server.ts` so its pages are included in the sitemap.
+   Individual rules override the default with their own optional `lastmod` field
 
 #### ✅ Adding a New Rule to an Existing Procedure
 

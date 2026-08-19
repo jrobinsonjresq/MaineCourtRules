@@ -1,5 +1,9 @@
 import type { PROCEDURE_TYPE } from '../../types';
 
+/** Date the bulk of this procedure's rule text was last published.
+ *  Individual rules override it with their own `lastmod`. */
+export const LASTMOD_EVIDENCE = '2025-05-12';
+
 export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 	{
 		id: 'ARTICLE	I',
@@ -130,6 +134,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-412',
+				lastmod: '2026-03-31',
 				id: 'RULE	412',
 				name: 'SEX-OFFENSE	 CASES:	 THE	 VICTIM’S	 SEXUAL	 BEHAVIOR	 OR	PREDISPOSITION'
 			},
@@ -359,6 +364,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-804',
+				lastmod: '2026-08-05',
 				id: 'RULE	804',
 				name: 'EXCEPTIONS	 TO	 THE	 RULE	 AGAINST	 HEARSAY—WHEN	 THE DECLARANT	IS	UNAVAILABLE	AS	A	WITNESS'
 			},
@@ -390,6 +396,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-903',
+				lastmod: '2026-08-05',
 				id: 'RULE	903',
 				name: 'SUBSCRIBING WITNESS’S TESTIMONY	UNNECESSARY'
 			}

@@ -1,5 +1,9 @@
 import type { PROCEDURE_TYPE } from '../../types';
 
+/** Date the bulk of this procedure's rule text was last published.
+ *  Individual rules override it with their own `lastmod`. */
+export const LASTMOD_CRIMINAL_PROCEDURE = '2025-05-12';
+
 export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 	{
 		id: 'I',
@@ -25,6 +29,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 		rules: [
 			{
 				slug: 'rule-3',
+				lastmod: '2026-08-05',
 				id: 'RULE 3',
 				name: 'THE COMPLAINT',
 				description:
@@ -32,6 +37,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-4',
+				lastmod: '2026-08-05',
 				id: 'RULE 4',
 				name: 'ARREST WARRANT OR SUMMONS',
 				description:
@@ -142,6 +148,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-16a',
+				lastmod: '2026-08-05',
 				id: 'RULE 16A',
 				name: 'DISCOVERY BY THE STATE',
 				description:
@@ -206,6 +213,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-25',
+				lastmod: '2026-08-05',
 				id: 'RULE 25',
 				name: 'INABILITY OF A JUDGE TO PROCEED; RECUSAL',
 				description:
