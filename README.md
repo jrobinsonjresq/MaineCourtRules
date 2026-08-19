@@ -6,40 +6,44 @@
 
 Follow these steps to get the project running locally:
 
-1. **Install Node.js**  
-   Recommended versions: **LTS**, or **18.18.0** / **22.11.0**  
-   Check your version:
+1. **Install Node.js 22.16.0**
+
+   This is pinned in `.nvmrc` to match the Cloudflare Pages v3 build image, which is
+   what actually builds the deployed site. Using a different major version locally is
+   the main source of "works on my machine" build differences. With
+   [nvm](https://github.com/nvm-sh/nvm):
 
    ```bash
-   node --version
+   nvm install && nvm use
    ```
 
-2. **Verify npm installation**
+2. **Enable pnpm 10.11.1 via Corepack**
+
+   Also matching the v3 build image. Corepack ships with Node, so nothing to install
+   globally:
 
    ```bash
-   npm --version
+   corepack enable && corepack prepare pnpm@10.11.1 --activate
    ```
 
-3. **Install `pnpm` globally** (if not already installed):
+   Note: pnpm 11 dropped support for the `pnpm.onlyBuiltDependencies` field in
+   `package.json` that this project relies on, so do not use it until that config is
+   migrated.
 
-   ```bash
-   npm install -g pnpm
-   ```
-
-4. **Clone the repository:**
+3. **Clone the repository:**
 
    ```bash
    git clone https://github.com/jrobinsonjresq/MaineCourtRules.git
    cd MaineCourtRules
    ```
 
-5. **Install project dependencies:**
+4. **Install project dependencies:**
 
    ```bash
    pnpm install
    ```
 
-6. **Start the development server:**
+5. **Start the development server:**
 
    ```bash
    pnpm dev
@@ -49,27 +53,27 @@ Follow these steps to get the project running locally:
    against the final static build. See [Testing search locally](#-testing-search-locally)
    below.
 
-7. **Make your changes** to content or code.
+6. **Make your changes** to content or code.
 
-8. **Stage your changes:**
+7. **Stage your changes:**
 
    ```bash
    git add .
    ```
 
-9. **Commit your changes:**
+8. **Commit your changes:**
 
    ```bash
    git commit -m "Describe your change"
    ```
 
-10. **Push to GitHub:**
+9. **Push to GitHub:**
 
-    ```bash
-    git push origin main
-    ```
+   ```bash
+   git push origin main
+   ```
 
-11. ✅ **Deployment** will automatically be triggered via **GitHub CI/CD → Cloudflare Pages**.
+10. ✅ **Deployment** will automatically be triggered via **GitHub CI/CD → Cloudflare Pages**.
 
 ---
 
