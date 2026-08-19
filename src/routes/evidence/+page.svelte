@@ -8,7 +8,7 @@
 	slug="/evidence"
 	data={DATA_EVIDENCE}
 	reviewedNote={[
-		'Last reviewed and edited June 29, 2018',
-		'Includes amendment effective August 1, 2018'
+		'Last reviewed and edited August 5, 2026',
+		'Includes amendment effective October 14, 2025'
 	]}
 />
