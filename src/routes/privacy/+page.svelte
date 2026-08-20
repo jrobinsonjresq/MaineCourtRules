@@ -20,8 +20,8 @@
 			<h2 class="font-semibold text-gray-900">Information Collected</h2>
 			<p>
 				This site collects limited network information only, to wit: each page view records the page
-				requested, the network the request came from (autonomous system number and organization),
-				and whatever geographic information Cloudflare itself reports.
+				requested, the network the request came from (autonomous system number & organization), and
+				whatever geographic information Cloudflare itself reports.
 			</p>
 			<p>
 				Cloudflare Web Analytics also runs here. It is cookieless and reports page views and
