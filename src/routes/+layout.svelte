@@ -120,6 +120,9 @@
 					>Content changelog (last updated {latestChangelogDate})</a
 				>
 			</p>
+			<p class="text-balance max-w-lg mx-auto mt-2 text-xs font-sans">
+				<a href="/privacy/" class="link text-gray-700">Privacy</a>
+			</p>
 		</div>
 		<br />
 	</footer>

@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"include": ["/*"],
+	"exclude": [
+		"/_app/*",
+		"/pagefind/*",
+		"/cdn-cgi/*",
+		"/AppPro.svg",
+		"/CivPro.svg",
+		"/CrimPro.svg",
+		"/Evidence.svg",
+		"/document.svg",
+		"/JREsq-stamp.png",
+		"/robots.txt",
+		"/sitemap.xml"
+	]
+}
