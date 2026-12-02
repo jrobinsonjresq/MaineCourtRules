@@ -3,7 +3,10 @@
 	import { fade } from 'svelte/transition';
 </script>
 
-<Seo title="Privacy — Maine Court Rules" description="What this site collects, what it doesn't, and why." />
+<Seo
+	title="Privacy — Maine Court Rules"
+	description="What this site collects, what it doesn't, and why."
+/>
 
 <div id="content-structure" in:fade>
 	<div id="content-main">
@@ -16,9 +19,8 @@
 
 			<h2 class="font-semibold text-gray-900">Information Collected</h2>
 			<p>
-				This site collects limited network information, to wit: the page
-				requested, the network the request came from, and
-				whatever geographic information Cloudflare itself reports.
+				This site collects limited network information, to wit: the page requested, the network the
+				request came from, and whatever geographic information Cloudflare itself reports.
 			</p>
 			<p>
 				Cloudflare Web Analytics also runs here. It is cookieless and reports page views and
