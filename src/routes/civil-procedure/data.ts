@@ -703,7 +703,7 @@ export const DATA_CIVIL_PROCEDURE: PROCEDURE_TYPE[] = [
 		rules: [
 			{
 				slug: 'rule-100',
-				lastmod: '2026-08-05',
+				lastmod: '2026-12-02',
 				id: 'RULE 100',
 				name: 'SCOPE OF THE FAMILY DIVISION RULES'
 			},
