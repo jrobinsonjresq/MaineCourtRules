@@ -7,3 +7,7 @@ bun.lockb
 
 # Licensing
 LICENSE
+
+# Claude Code worktrees (git excludes these via .git/info/exclude;
+# Prettier and ESLint do not read that file)
+.claude/
