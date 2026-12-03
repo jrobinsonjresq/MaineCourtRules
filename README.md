@@ -34,9 +34,10 @@ content-audit history.
    corepack enable && corepack prepare pnpm@10.11.1 --activate
    ```
 
-   Note: pnpm 11 dropped support for the `pnpm.onlyBuiltDependencies` field in
-   `package.json` that this project relies on, so do not use it until that config
-   is migrated.
+   Note that this version is not enforced by the repository — there is no
+   `packageManager` field in `package.json` — so it is on you to match it. It
+   matters: pnpm 11 dropped support for the `pnpm.onlyBuiltDependencies` field
+   that this project relies on, and will not honor it.
 
 3. **Clone and install.**
 
@@ -57,49 +58,111 @@ content-audit history.
    Search (Pagefind) will 404 under `pnpm dev` — its index is only generated
    against the final static build. See [Testing search locally](#testing-search-locally).
 
-Other scripts: `pnpm check` (svelte-check), `pnpm lint` (prettier + eslint),
-`pnpm format` (prettier --write).
+Other scripts: `pnpm build` (static build plus Pagefind index), `pnpm check`
+(svelte-check), `pnpm lint` (prettier + eslint), `pnpm format` (prettier --write).
 
 ## Content structure
 
-All rule content lives in `src/routes`.
+All rule content lives in `src/routes`, one folder per procedure plus the
+site's own pages:
 
-![Content structure](./docs/assets/content-structure.png)
+```
+src/routes
+├── +layout.svelte        header, footer, search, loading state
+├── +layout.ts
+├── +page.svelte          home
+├── +error.svelte         404 and other errors
+├── changelog/            content-audit history
+├── privacy/
+├── sitemap.xml/          +server.ts, generated at build time
+├── civil-procedure/
+├── criminal-procedure/
+├── appellate-procedure/
+└── evidence/
+```
 
-Each **procedure** (Civil Procedure, Criminal Procedure, and so on) is a folder
-named with a slug, such as `civil-procedure`. Inside it:
+Each procedure folder has the same shape:
 
-- `+page.svelte` — the procedure's landing page. A thin wrapper around the shared
-  `$lib/components/ProcedureLanding.svelte`.
+```
+evidence/
+├── +page.svelte          contents page — a thin ProcedureLanding wrapper
+├── data.ts               table of contents + LASTMOD_EVIDENCE
+└── (rule)/
+    ├── +layout.svelte    a thin RuleLayout wrapper
+    ├── rule-101/
+    │   └── +page.svelte  the rule's text
+    ├── rule-102/
+    │   └── +page.svelte
+    └── …
+```
 
-  ![Procedure page](./docs/assets/procedure-page.png)
+- **`+page.svelte`** is the procedure's contents page, a thin wrapper around the
+  shared `$lib/components/ProcedureLanding.svelte`.
 
-- `data.ts` — the table of contents for that procedure, typed as `PROCEDURE_TYPE[]`,
-  plus an exported `LASTMOD_<PROCEDURE>` date.
+- **`data.ts`** holds that procedure's table of contents, typed as
+  `PROCEDURE_TYPE[]`, and exports a `LASTMOD_<PROCEDURE>` date:
 
-  ![Table of contents](./docs/assets/toc-page.png)
+  ```ts
+  import type { PROCEDURE_TYPE } from '../../types';
 
-  ![Table of contents source](./docs/assets/toc-code.png)
+  /** Date the bulk of this procedure's rule text was last published.
+   *  Individual rules override it with their own `lastmod`. */
+  export const LASTMOD_EVIDENCE = '2025-05-12';
 
-- `(rule)/` — a folder holding every individual rule page.
+  export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
+  	{
+  		id: 'ARTICLE I',
+  		name: 'GENERAL PROVISIONS',
+  		rules: [
+  			{ slug: 'rule-101', id: 'RULE 101', name: 'APPLICABILITY; DEFINITIONS; TITLE' },
+  			{ slug: 'rule-102', id: 'RULE 102', name: 'PURPOSE' }
+  		]
+  	}
+  ];
+  ```
 
-  ![Rules folder](./docs/assets/rules.png)
+  A rule whose text changed on its own date carries a `lastmod` of its own,
+  which overrides the procedure-level constant for that rule in the sitemap:
 
-Inside `(rule)/`:
+  ```ts
+  { slug: 'rule-412', lastmod: '2026-03-31', id: 'RULE 412', name: '…' }
+  ```
 
-- `+layout.svelte` — a thin wrapper passing this procedure's title, slug, and data
-  into the shared `$lib/components/RuleLayout.svelte` (breadcrumb, sidebar TOC,
-  mobile TOC, font settings). All four procedures share that one component, so
-  editing `RuleLayout.svelte` changes layout behavior for every procedure at once.
+- **`(rule)/+layout.svelte`** is a thin wrapper passing this procedure's title,
+  slug and data into the shared `$lib/components/RuleLayout.svelte` (breadcrumb,
+  sidebar TOC, mobile TOC, font settings). All four procedures share that one
+  component, so editing `RuleLayout.svelte` changes layout behavior for every
+  procedure at once.
 
-  ![Rule layout](./docs/assets/rule-layout.png)
+- **`(rule)/rule-*/+page.svelte`** holds one rule's text. To edit a rule, edit
+  that file. They are plain markup:
 
-- One subfolder per rule (`rule-1a`, `rule-2b`, …), each containing a
-  `+page.svelte` with the rule's text. To edit a rule, edit that file.
+  ```svelte
+  <script>
+  	import Seo from '$lib/components/SEO.svelte';
+  	import { fade } from 'svelte/transition';
 
-  ![Rule page](./docs/assets/rule-page.png)
+  	const title = 'RULE 102. PURPOSE';
+  </script>
 
-  ![Rule source](./docs/assets/rule-code.png)
+  <Seo {title} />
+
+  <div id="content-main" in:fade>
+  	<h1 class="title">{title}</h1>
+  	<div class="body">
+  		<p>These rules should be construed so as to administer every proceeding fairly…</p>
+  	</div>
+  </div>
+  ```
+
+### The Evidence contents page is a special case
+
+`ProcedureLanding` takes an optional `sourceNote` prop, rendered beneath the
+usual review note in smaller type. Only Evidence passes it. The State has not
+reissued its combined Rules of Evidence since June 29, 2018, so that page's
+currency dates are built from the individual amendment orders rather than copied
+from a State cover page, and the note says so. The other three pass nothing and
+the markup is omitted entirely.
 
 ## Adding rules and procedures
 
@@ -154,8 +217,7 @@ Inside `(rule)/`:
 5. Add one `(rule)/rule-*/+page.svelte` per rule, as in any existing procedure.
 
 6. Register the procedure in the sitemap: add its `{ slug, data, lastmod }` to the
-   `PROCEDURES` list in `src/routes/sitemap.xml/+server.ts`. Individual rules can
-   override the default with their own optional `lastmod` field.
+   `PROCEDURES` list in `src/routes/sitemap.xml/+server.ts`.
 
    This step is manual and easy to forget — a new procedure will silently stay out
    of the sitemap without it.
@@ -175,29 +237,47 @@ output (via [`serve`](https://github.com/vercel/serve)) so `/pagefind/*` resolve
 
 ## Sitemap and robots.txt
 
-`sitemap.xml` is generated at build time by `src/routes/sitemap.xml/+server.ts`
-from the same `data.ts` files that drive the tables of contents, so it stays in
-sync automatically. `static/robots.txt` points crawlers at it.
+`sitemap.xml` is generated at build time by `src/routes/sitemap.xml/+server.ts`.
+Rule entries come from the same `data.ts` files that drive the tables of contents,
+so those stay in sync by themselves. The entries for the home, changelog and
+privacy pages use hand-maintained constants at the top of that file, which need
+updating when those pages change materially. `static/robots.txt` points crawlers
+at the sitemap.
 
 ## Analytics
 
 `functions/_middleware.js` is a Cloudflare Pages Function that records which
-_networks_ read these rules — the visiting network's ASN and registered
-organization name, plus coarse geography and the path requested. It deliberately
-never records the client IP address or user agent, and it writes to Workers
-Analytics Engine through the `SITE_ANALYTICS` binding. With no binding configured
-(local `pnpm dev`, or a deploy before the binding exists) it does nothing. The
-[privacy page](https://mainecourtrules.org/privacy/) states the same thing to
-readers.
+_networks_ read these rules. Per request it stores the visiting network's ASN and
+registered organization name, the country, region and city Cloudflare reports,
+the path requested, and whether Cloudflare identifies the client as a verified
+bot. It deliberately never records the client IP address or user agent, and it
+writes to Workers Analytics Engine through the `SITE_ANALYTICS` binding. With no
+binding configured (local `pnpm dev`, or a deploy before the binding exists) it
+does nothing. The [privacy page](https://mainecourtrules.org/privacy/) describes
+this to readers.
 
 ## Contributing
 
 Corrections to rule text are the most valuable contributions, and they are held
 to a specific standard: **a content change must cite the Maine Judicial Branch
 source that supports it** — the promulgation order, or the official publication
-and its date. "This reads better" is not a correction. A change that fixes real
-rule text should also add an entry to `src/lib/changelog.ts`, newest first, and
-may need the procedure's `reviewedNote` and `LASTMOD_*` date updated to match.
+and its date. "This reads better" is not a correction.
+
+A change that fixes real rule text should also:
+
+- add an entry to `src/lib/changelog.ts`, newest first, and bump
+  `LASTMOD_CHANGELOG` in `src/routes/sitemap.xml/+server.ts`;
+- give the affected rule its own `lastmod` in that procedure's `data.ts`, or
+  update the existing one — the procedure-level `LASTMOD_*` constants are
+  fallbacks for rules that carry no date of their own, and generally stay put;
+- update that procedure's `reviewedNote` if the change moves what the page is
+  current through.
+
+One practical warning for anyone checking rule text against the State's own
+amendment orders: those orders are published as redlines, and `pdftotext` and
+similar extractors render struck-through words as ordinary text. Extracted text
+can silently fuse deleted and inserted language into a sentence that appears in
+neither the old rule nor the new one. Read the orders as rendered pages.
 
 Code changes are welcome on the same terms as any project.
 
@@ -218,14 +298,17 @@ later** — see [LICENSE](./LICENSE). If you deploy a modified version for other
 to use over a network, AGPL section 13 requires you to offer those users your
 modified source.
 
-Two things fall outside that license:
+Three things fall outside that license:
 
 - **The rule text itself** is an edict of a state government. No copyright is
   claimed in it and nothing here restricts its use.
 - **The JREsq marks and logo files** are reserved, all rights retained, and a
   fork may not present itself as maintained or endorsed by John Robinson or his
   firm.
+- **The icon glyphs** come from third-party sets — Material Symbols, Remix Icon,
+  MingCute and Carbon under Apache-2.0, Eva Icons and Ionicons under MIT, and
+  Lucide under ISC. Their notices are reproduced in `NOTICE.md`, and a copy of
+  the Apache-2.0 text is in [`LICENSES/Apache-2.0.txt`](./LICENSES/Apache-2.0.txt).
 
-[NOTICE.md](./NOTICE.md) sets out both carve-outs precisely, along with an
-unresolved question about the provenance of the icon glyphs. Read it before
-relying on this repository's licensing.
+[NOTICE.md](./NOTICE.md) sets out all three carve-outs precisely, file by file.
+Read it before relying on this repository's licensing.
