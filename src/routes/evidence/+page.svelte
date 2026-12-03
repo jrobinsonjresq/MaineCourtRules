@@ -11,9 +11,10 @@
 		'Last reviewed and edited December 2, 2026',
 		'Includes amendments effective through November 1, 2026'
 	]}
-	sourceNote={'The State has not reissued its combined Rules of Evidence since June 29, 2018. ' +
-		'This page incorporates the amendment orders entered since then, so the dates above are ' +
-		'the maintainer’s determination from those orders rather than a currency date published ' +
-		'by the State. The other three rule sets on this site reproduce the dates the State ' +
-		'prints on its own cover pages.'}
+	sourceNote={'Maintainer’s Note: Based on a review of its website, it does not appear the Maine ' +
+		'Judicial Branch has reissued its combined Rules of Evidence PDF since June 29, 2018. ' +
+		'This page incorporates the amendment orders entered by the Law Court since that date, ' +
+		'so the currency dates stated above are based on the maintainer’s determination rather ' +
+		'than a date published by the Law Court itself. The other three rule sets on this site ' +
+		'reproduce the dates the Court prints on the cover pages of its official publications.'}
 />
