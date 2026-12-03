@@ -19,7 +19,7 @@
 			Rule 101(c) applies to minor plaintiffs in protection from abuse cases, and Rule 129
 			establishes the procedure to be used in child protection cases when a child who is in the
 			custody of the Department of Health and Human Services is placed in a children’s residential
-			treatment program that qualifies as a Qualified Residential Treatment Program. The District
+			treatment program that qualifies as a qualified residential treatment program. The District
 			Court shall have exclusive jurisdiction over such actions, except that (1) any issue on which
 			there is a constitutional right to a trial by jury may be heard and decided by a jury in the
 			Superior Court upon a proper and timely request for transfer in accordance with Rule 76, and

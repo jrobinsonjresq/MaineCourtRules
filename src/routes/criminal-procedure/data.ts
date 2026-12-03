@@ -45,6 +45,7 @@ export const DATA_CRIMINAL_PROCEDURE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-4a',
+				lastmod: '2026-12-02',
 				id: 'RULE 4A',
 				name: 'PROBABLE CAUSE DETERMINATION UPON WARRANTLESS ARREST FOR ANY CRIME',
 				description: '(a) Timing: Required Findings.\n(b) Evidence.\n(c) Record.'

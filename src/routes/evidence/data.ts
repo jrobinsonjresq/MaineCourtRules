@@ -391,6 +391,7 @@ export const DATA_EVIDENCE: PROCEDURE_TYPE[] = [
 			},
 			{
 				slug: 'rule-902',
+				lastmod: '2026-12-02',
 				id: 'RULE	902',
 				name: 'EVIDENCE	THAT	IS	SELF-AUTHENTICATING'
 			},

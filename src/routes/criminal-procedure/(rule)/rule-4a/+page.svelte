@@ -29,7 +29,7 @@
 			consider:
 		</p>
 
-		<p>&emsp;&emsp;(1) the sworn complaint;</p>
+		<p>&emsp;&emsp;(1) the complaint made in compliance with Rule 3(b);</p>
 
 		<p>&emsp;&emsp;(2) an affidavit or affidavits, if any, filed by the State;</p>
 
@@ -42,7 +42,7 @@
 
 		<p>
 			&emsp;(c) Record. A finding that probable cause does or does not exist shall be endorsed on
-			the complaint or other appropriate document and filed together with the sworn complaint,
+			the complaint or other appropriate document and filed together with the complaint,
 			affidavit(s), or other written or recorded record with the clerk of the Unified Criminal
 			Docket having jurisdiction of the crime for which the arrested defendant is charged.
 		</p>
