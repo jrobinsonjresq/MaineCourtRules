@@ -16,9 +16,10 @@ content-audit history.
 
 1. **Install Node.js 22.16.0.**
 
-   Pinned in `.nvmrc` to match the Cloudflare Pages v3 build image, which is what
-   actually builds the deployed site. Using a different major version locally is
-   the main source of "works on my machine" build differences. With
+   Pinned in `.nvmrc`. Cloudflare Pages reads that file, so this is the version
+   that builds the deployed site — the build image's own default Node version
+   does not come into it. Using a different major version locally is the main
+   source of "works on my machine" build differences. With
    [nvm](https://github.com/nvm-sh/nvm):
 
    ```bash
@@ -27,17 +28,21 @@ content-audit history.
 
 2. **Enable pnpm 10.11.1 via Corepack.**
 
-   Also matching the v3 build image. Corepack ships with Node, so nothing to
-   install globally:
+   Pinned in `package.json` as `"packageManager": "pnpm@10.11.1"`, which is the
+   field Corepack reads. Corepack ships with Node, so nothing to install
+   globally:
 
    ```bash
    corepack enable && corepack prepare pnpm@10.11.1 --activate
    ```
 
-   Note that this version is not enforced by the repository — there is no
-   `packageManager` field in `package.json` — so it is on you to match it. It
-   matters: pnpm 11 dropped support for the `pnpm.onlyBuiltDependencies` field
-   that this project relies on, and will not honor it.
+   `package.json` also declares `engines`, and `.npmrc` sets
+   `engine-strict=true`, so a version mismatch fails `pnpm install` instead of
+   producing a subtly different build. Node is bounded below at 22.16.0. pnpm is
+   bounded to the 10.x line, because pnpm 11 dropped support for the
+   `pnpm.onlyBuiltDependencies` field this project uses to let esbuild run its
+   install script: under pnpm 11 that field is ignored, the script never runs,
+   and the missing binary surfaces much later as a `vite build` failure.
 
 3. **Clone and install.**
 
