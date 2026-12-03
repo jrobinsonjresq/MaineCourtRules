@@ -11,7 +11,7 @@ const SITE_URL = 'https://mainecourtrules.org';
 // Dates the site's non-rule pages last changed materially.
 const LASTMOD_HOME = '2026-08-14';
 const LASTMOD_CHANGELOG = '2026-12-02';
-const LASTMOD_PRIVACY = '2026-08-19';
+const LASTMOD_PRIVACY = '2026-12-03';
 
 const PROCEDURES: { slug: string; data: PROCEDURE_TYPE[]; lastmod: string }[] = [
 	{ slug: '/civil-procedure', data: DATA_CIVIL_PROCEDURE, lastmod: LASTMOD_CIVIL_PROCEDURE },
