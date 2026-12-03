@@ -9,9 +9,16 @@
 		slug: string;
 		data: PROCEDURE_TYPE[];
 		reviewedNote: string[];
+		/**
+		 * Optional. Explains where the `reviewedNote` dates come from, for a rule set
+		 * whose note is not a reproduction of a State cover page. Only Evidence needs
+		 * this: the State has not reissued its combined Evidence text since 2018, so
+		 * that note is written from the amendment orders instead.
+		 */
+		sourceNote?: string;
 	};
 
-	const { title, slug, data, reviewedNote }: Props = $props();
+	const { title, slug, data, reviewedNote, sourceNote }: Props = $props();
 </script>
 
 <Seo {title} description={`A digital republication of the ${title}`} />
@@ -25,6 +32,9 @@
 						{line}{#if i < reviewedNote.length - 1}<br />{/if}
 					{/each}
 				</p>
+				{#if sourceNote}
+					<p class="source-note">{sourceNote}</p>
+				{/if}
 			{/snippet}
 		</TableOfContents>
 	</div>

@@ -37,6 +37,9 @@ body {
 #content-structure .note {
 	@apply mb-2 text-gray-700 border-l-2 border-gray-200 pl-2.5 py-0.5;
 }
+#content-structure .source-note {
+	@apply mb-3 max-w-prose pl-2.5 text-sm text-gray-600;
+}
 
 #content {
 	@apply flex items-start flex-col md:flex-row md:p-4 w-full max-w-7xl mx-auto gap-4 pb-8 min-h-[70dvh];
