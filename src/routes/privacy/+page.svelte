@@ -20,7 +20,9 @@
 			<h2 class="font-semibold text-gray-900">Information Collected</h2>
 			<p>
 				This site collects limited network information, to wit: the page requested, the network the
-				request came from, and whatever geographic information Cloudflare itself reports.
+				request came from, whatever geographic information Cloudflare itself reports, and whether
+				Cloudflare identifies the request as coming from a verified bot — a search engine's crawler,
+				for example — rather than from a person.
 			</p>
 			<p>
 				Cloudflare Web Analytics also runs here. It is cookieless and reports page views and
